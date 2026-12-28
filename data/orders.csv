@@ -1,0 +1,1692 @@
+order_id,date,product,category,region,salesperson,qty,unit_price,discount,unit_cost
+NT-10001,2025-12-01,Laptop Stand,Office,West,T. Hayes,15,36.0,0.1,19.0
+NT-10002,2025-12-01,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0,6.1
+NT-10003,2025-12-01,Glass Food Container Set,Kitchen,East,L. Brooks,4,32.0,0,18.4
+NT-10004,2025-12-01,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0,9.2
+NT-10005,2025-12-01,Glass Food Container Set,Kitchen,West,T. Hayes,10,32.0,0.15,18.4
+NT-10006,2025-12-01,Laptop Stand,Office,North,J. Mills,2,36.0,0,19.0
+NT-10007,2025-12-02,LED Desk Lamp,Home,North,J. Mills,2,39.0,0.05,21.5
+NT-10008,2025-12-02,Cotton Throw Blanket,Home,South,R. Stone,15,45.0,0,26.0
+NT-10009,2025-12-02,Canvas Tote Bag,Travel,South,R. Stone,6,16.0,0,7.3
+NT-10010,2025-12-02,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0.05,7.3
+NT-10011,2025-12-02,Notebook Pack of 5,Office,East,L. Brooks,24,14.0,0,6.1
+NT-10012,2025-12-02,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0,6.1
+NT-10013,2025-12-03,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0.15,6.1
+NT-10014,2025-12-03,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-10015,2025-12-03,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0,7.3
+NT-10016,2025-12-03,Glass Food Container Set,Kitchen,West,T. Hayes,2,32.0,0.05,18.4
+NT-10017,2025-12-03,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0,6.1
+NT-10018,2025-12-03,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0,6.1
+NT-10019,2025-12-04,Packing Cube Set,Travel,West,T. Hayes,6,29.0,0.05,14.8
+NT-10020,2025-12-04,Wall Clock,Home,East,J. Mills,6,28.0,0.15,15.1
+NT-10021,2025-12-04,Travel Backpack,Travel,West,T. Hayes,24,64.0,0.05,37.5
+NT-10022,2025-12-04,Packing Cube Set,Travel,South,R. Stone,10,29.0,0,14.8
+NT-10023,2025-12-04,Wall Clock,Home,North,A. Carter,6,28.0,0,15.1
+NT-10024,2025-12-04,Canvas Tote Bag,Travel,East,L. Brooks,4,16.0,0.05,7.3
+NT-10025,2025-12-04,Desk Organizer,Office,West,T. Hayes,4,22.0,0,11.4
+NT-10026,2025-12-04,Notebook Pack of 5,Office,East,J. Mills,10,14.0,0.1,6.1
+NT-10027,2025-12-05,Bamboo Cutting Board,Kitchen,East,J. Mills,2,24.0,0.05,12.9
+NT-10028,2025-12-05,Packing Cube Set,Travel,East,J. Mills,6,29.0,0,14.8
+NT-10029,2025-12-05,Bamboo Cutting Board,Kitchen,West,T. Hayes,2,24.0,0,12.9
+NT-10030,2025-12-05,Packing Cube Set,Travel,North,J. Mills,10,29.0,0.1,14.8
+NT-10031,2025-12-06,Travel Backpack,Travel,North,J. Mills,4,64.0,0,37.5
+NT-10032,2025-12-06,LED Desk Lamp,Home,North,J. Mills,6,39.0,0.05,21.5
+NT-10033,2025-12-06,Bamboo Cutting Board,Kitchen,South,R. Stone,6,24.0,0,12.9
+NT-10034,2025-12-06,Glass Food Container Set,Kitchen,East,J. Mills,2,32.0,0.05,18.4
+NT-10035,2025-12-06,Bamboo Cutting Board,Kitchen,East,L. Brooks,6,24.0,0.05,12.9
+NT-10036,2025-12-07,Canvas Tote Bag,Travel,North,A. Carter,10,16.0,0,7.3
+NT-10037,2025-12-07,Travel Backpack,Travel,North,A. Carter,6,64.0,0,37.5
+NT-10038,2025-12-07,Cotton Throw Blanket,Home,North,J. Mills,4,45.0,0,26.0
+NT-10039,2025-12-07,Wall Clock,Home,West,T. Hayes,4,28.0,0,15.1
+NT-10040,2025-12-08,Laptop Stand,Office,South,R. Stone,10,36.0,0.1,19.0
+NT-10041,2025-12-08,Glass Food Container Set,Kitchen,West,T. Hayes,10,32.0,0,18.4
+NT-10042,2025-12-08,Canvas Tote Bag,Travel,West,T. Hayes,24,16.0,0,7.3
+NT-10043,2025-12-08,Bamboo Cutting Board,Kitchen,East,L. Brooks,2,24.0,0.05,12.9
+NT-10044,2025-12-08,Laptop Stand,Office,East,L. Brooks,6,36.0,0,19.0
+NT-10045,2025-12-08,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0,6.1
+NT-10046,2025-12-08,Steel Water Bottle,Kitchen,North,J. Mills,10,18.0,0,9.2
+NT-10047,2025-12-09,LED Desk Lamp,Home,West,T. Hayes,15,39.0,0,21.5
+NT-10048,2025-12-09,Glass Food Container Set,Kitchen,North,J. Mills,6,32.0,0,18.4
+NT-10049,2025-12-09,Steel Water Bottle,Kitchen,North,A. Carter,2,18.0,0,9.2
+NT-10050,2025-12-09,Travel Backpack,Travel,West,T. Hayes,10,64.0,0,37.5
+NT-10051,2025-12-09,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0,6.1
+NT-10052,2025-12-10,Wall Clock,Home,West,T. Hayes,10,28.0,0.1,15.1
+NT-10053,2025-12-10,Notebook Pack of 5,Office,West,T. Hayes,4,14.0,0.05,6.1
+NT-10054,2025-12-10,Steel Water Bottle,Kitchen,East,L. Brooks,4,18.0,0,9.2
+NT-10055,2025-12-10,Desk Organizer,Office,East,L. Brooks,4,22.0,0,11.4
+NT-10056,2025-12-11,Travel Backpack,Travel,North,A. Carter,10,64.0,0,37.5
+NT-10057,2025-12-11,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0,6.1
+NT-10058,2025-12-11,Travel Backpack,Travel,South,R. Stone,6,64.0,0,37.5
+NT-10059,2025-12-11,Cotton Throw Blanket,Home,North,J. Mills,10,45.0,0.05,26.0
+NT-10060,2025-12-11,Bamboo Cutting Board,Kitchen,North,J. Mills,15,24.0,0.05,12.9
+NT-10061,2025-12-12,Glass Food Container Set,Kitchen,North,J. Mills,6,32.0,0.15,18.4
+NT-10062,2025-12-12,Bamboo Cutting Board,Kitchen,East,L. Brooks,15,24.0,0,12.9
+NT-10063,2025-12-12,Notebook Pack of 5,Office,West,T. Hayes,4,14.0,0,6.1
+NT-10064,2025-12-12,Desk Organizer,Office,North,A. Carter,6,22.0,0,11.4
+NT-10065,2025-12-12,Steel Water Bottle,Kitchen,North,A. Carter,15,18.0,0.1,9.2
+NT-10066,2025-12-13,Travel Backpack,Travel,North,J. Mills,4,64.0,0,37.5
+NT-10067,2025-12-13,Cotton Throw Blanket,Home,East,J. Mills,15,45.0,0.05,26.0
+NT-10068,2025-12-13,LED Desk Lamp,Home,North,J. Mills,4,39.0,0.1,21.5
+NT-10069,2025-12-14,Travel Backpack,Travel,West,T. Hayes,10,64.0,0.05,37.5
+NT-10070,2025-12-14,Steel Water Bottle,Kitchen,South,R. Stone,2,18.0,0.05,9.2
+NT-10071,2025-12-14,Travel Backpack,Travel,North,A. Carter,15,64.0,0.05,37.5
+NT-10072,2025-12-14,LED Desk Lamp,Home,North,J. Mills,6,39.0,0.15,21.5
+NT-10073,2025-12-14,Laptop Stand,Office,East,L. Brooks,24,36.0,0,19.0
+NT-10074,2025-12-15,Laptop Stand,Office,South,R. Stone,4,36.0,0,19.0
+NT-10075,2025-12-15,Laptop Stand,Office,South,R. Stone,4,36.0,0.05,19.0
+NT-10076,2025-12-15,Steel Water Bottle,Kitchen,East,J. Mills,15,18.0,0,9.2
+NT-10077,2025-12-15,Desk Organizer,Office,East,L. Brooks,10,22.0,0,11.4
+NT-10078,2025-12-15,LED Desk Lamp,Home,North,A. Carter,15,39.0,0,21.5
+NT-10079,2025-12-15,Packing Cube Set,Travel,East,L. Brooks,15,29.0,0,14.8
+NT-10080,2025-12-16,LED Desk Lamp,Home,East,L. Brooks,2,39.0,0.15,21.5
+NT-10081,2025-12-16,Laptop Stand,Office,West,T. Hayes,6,36.0,0,19.0
+NT-10082,2025-12-16,Notebook Pack of 5,Office,South,R. Stone,2,14.0,0,6.1
+NT-10083,2025-12-16,Canvas Tote Bag,Travel,East,J. Mills,15,16.0,0,7.3
+NT-10084,2025-12-16,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0,9.2
+NT-10085,2025-12-16,Notebook Pack of 5,Office,North,J. Mills,6,14.0,0,6.1
+NT-10086,2025-12-17,Canvas Tote Bag,Travel,South,R. Stone,4,16.0,0,7.3
+NT-10087,2025-12-17,Canvas Tote Bag,Travel,West,T. Hayes,6,16.0,0.05,7.3
+NT-10088,2025-12-17,Cotton Throw Blanket,Home,North,A. Carter,6,45.0,0,26.0
+NT-10089,2025-12-17,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0,9.2
+NT-10090,2025-12-17,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0,18.4
+NT-10091,2025-12-17,LED Desk Lamp,Home,South,R. Stone,6,39.0,0,21.5
+NT-10092,2025-12-17,LED Desk Lamp,Home,South,R. Stone,10,39.0,0.1,21.5
+NT-10093,2025-12-18,Packing Cube Set,Travel,West,T. Hayes,6,29.0,0.05,14.8
+NT-10094,2025-12-18,Steel Water Bottle,Kitchen,South,R. Stone,2,18.0,0,9.2
+NT-10095,2025-12-18,Glass Food Container Set,Kitchen,South,R. Stone,15,32.0,0.05,18.4
+NT-10096,2025-12-18,Canvas Tote Bag,Travel,South,R. Stone,2,16.0,0,7.3
+NT-10097,2025-12-19,Glass Food Container Set,Kitchen,North,A. Carter,10,32.0,0,18.4
+NT-10098,2025-12-19,Notebook Pack of 5,Office,South,R. Stone,6,14.0,0,6.1
+NT-10099,2025-12-19,Steel Water Bottle,Kitchen,South,R. Stone,24,18.0,0,9.2
+NT-10100,2025-12-19,Notebook Pack of 5,Office,East,L. Brooks,6,14.0,0.05,6.1
+NT-10101,2025-12-19,Notebook Pack of 5,Office,East,L. Brooks,2,14.0,0.1,6.1
+NT-10102,2025-12-19,Steel Water Bottle,Kitchen,East,L. Brooks,24,18.0,0.1,9.2
+NT-10103,2025-12-19,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0,6.1
+NT-10104,2025-12-20,Laptop Stand,Office,South,R. Stone,2,36.0,0,19.0
+NT-10105,2025-12-20,Steel Water Bottle,Kitchen,West,T. Hayes,15,18.0,0,9.2
+NT-10106,2025-12-20,Cotton Throw Blanket,Home,South,R. Stone,4,45.0,0,26.0
+NT-10107,2025-12-20,Canvas Tote Bag,Travel,West,T. Hayes,24,16.0,0,7.3
+NT-10108,2025-12-20,Canvas Tote Bag,Travel,West,T. Hayes,6,16.0,0.05,7.3
+NT-10109,2025-12-20,Cotton Throw Blanket,Home,North,A. Carter,10,45.0,0.15,26.0
+NT-10110,2025-12-20,Travel Backpack,Travel,East,J. Mills,10,64.0,0.1,37.5
+NT-10111,2025-12-21,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0.05,18.4
+NT-10112,2025-12-21,Glass Food Container Set,Kitchen,West,T. Hayes,2,32.0,0.05,18.4
+NT-10113,2025-12-21,Canvas Tote Bag,Travel,South,R. Stone,6,16.0,0.05,7.3
+NT-10114,2025-12-22,Bamboo Cutting Board,Kitchen,East,L. Brooks,10,24.0,0,12.9
+NT-10115,2025-12-22,Canvas Tote Bag,Travel,East,L. Brooks,10,16.0,0.1,7.3
+NT-10116,2025-12-22,LED Desk Lamp,Home,North,A. Carter,2,39.0,0.15,21.5
+NT-10117,2025-12-22,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0,6.1
+NT-10118,2025-12-22,Bamboo Cutting Board,Kitchen,North,J. Mills,15,24.0,0.15,12.9
+NT-10119,2025-12-23,Packing Cube Set,Travel,North,J. Mills,4,29.0,0,14.8
+NT-10120,2025-12-23,Desk Organizer,Office,North,A. Carter,2,22.0,0,11.4
+NT-10121,2025-12-23,Canvas Tote Bag,Travel,East,J. Mills,4,16.0,0,7.3
+NT-10122,2025-12-23,Laptop Stand,Office,West,T. Hayes,6,36.0,0,19.0
+NT-10123,2025-12-23,Canvas Tote Bag,Travel,North,A. Carter,10,16.0,0,7.3
+NT-10124,2025-12-24,Cotton Throw Blanket,Home,East,J. Mills,10,45.0,0,26.0
+NT-10125,2025-12-24,Cotton Throw Blanket,Home,North,J. Mills,6,45.0,0,26.0
+NT-10126,2025-12-24,Travel Backpack,Travel,East,L. Brooks,15,64.0,0,37.5
+NT-10127,2025-12-24,Glass Food Container Set,Kitchen,East,J. Mills,10,32.0,0.05,18.4
+NT-10128,2025-12-24,Bamboo Cutting Board,Kitchen,North,J. Mills,4,24.0,0.1,12.9
+NT-10129,2025-12-24,Travel Backpack,Travel,North,A. Carter,10,64.0,0.1,37.5
+NT-10130,2025-12-24,Canvas Tote Bag,Travel,North,J. Mills,6,16.0,0,7.3
+NT-10131,2025-12-25,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0,21.5
+NT-10132,2025-12-25,Travel Backpack,Travel,South,R. Stone,15,64.0,0.05,37.5
+NT-10133,2025-12-25,LED Desk Lamp,Home,North,A. Carter,6,39.0,0,21.5
+NT-10134,2025-12-25,Canvas Tote Bag,Travel,East,L. Brooks,10,16.0,0,7.3
+NT-10135,2025-12-25,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-10136,2025-12-26,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0,6.1
+NT-10137,2025-12-26,Bamboo Cutting Board,Kitchen,South,R. Stone,2,24.0,0,12.9
+NT-10138,2025-12-26,Laptop Stand,Office,North,A. Carter,10,36.0,0,19.0
+NT-10139,2025-12-26,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0,6.1
+NT-10140,2025-12-26,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-10141,2025-12-26,Laptop Stand,Office,West,T. Hayes,2,36.0,0,19.0
+NT-10142,2025-12-27,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0,9.2
+NT-10143,2025-12-27,Travel Backpack,Travel,South,R. Stone,6,64.0,0.05,37.5
+NT-10144,2025-12-27,LED Desk Lamp,Home,West,T. Hayes,4,39.0,0,21.5
+NT-10145,2025-12-27,Desk Organizer,Office,North,A. Carter,24,22.0,0,11.4
+NT-10146,2025-12-27,Cotton Throw Blanket,Home,North,A. Carter,6,45.0,0,26.0
+NT-10147,2025-12-27,Canvas Tote Bag,Travel,West,T. Hayes,6,16.0,0,7.3
+NT-10148,2025-12-28,Glass Food Container Set,Kitchen,North,A. Carter,6,32.0,0.1,18.4
+NT-10149,2025-12-28,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0.1,9.2
+NT-10150,2025-12-28,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0,7.3
+NT-10151,2025-12-28,Travel Backpack,Travel,West,T. Hayes,15,64.0,0,37.5
+NT-10152,2025-12-29,Packing Cube Set,Travel,West,T. Hayes,2,29.0,0,14.8
+NT-10153,2025-12-29,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0.05,6.1
+NT-10154,2025-12-29,Laptop Stand,Office,North,A. Carter,6,36.0,0,19.0
+NT-10155,2025-12-29,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-10156,2025-12-29,Cotton Throw Blanket,Home,North,A. Carter,2,45.0,0,26.0
+NT-10157,2025-12-29,Steel Water Bottle,Kitchen,East,L. Brooks,4,18.0,0,9.2
+NT-10158,2025-12-29,Glass Food Container Set,Kitchen,East,J. Mills,4,32.0,0.05,18.4
+NT-10159,2025-12-29,Bamboo Cutting Board,Kitchen,North,J. Mills,2,24.0,0.05,12.9
+NT-10160,2025-12-30,Travel Backpack,Travel,East,L. Brooks,10,64.0,0,37.5
+NT-10161,2025-12-30,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0,6.1
+NT-10162,2025-12-30,Bamboo Cutting Board,Kitchen,West,T. Hayes,24,24.0,0,12.9
+NT-10163,2025-12-30,Wall Clock,Home,East,J. Mills,2,28.0,0.05,15.1
+NT-10164,2025-12-31,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-10165,2025-12-31,Travel Backpack,Travel,North,A. Carter,24,64.0,0,37.5
+NT-10166,2025-12-31,Desk Organizer,Office,East,L. Brooks,4,22.0,0,11.4
+NT-10167,2025-12-31,Travel Backpack,Travel,East,J. Mills,2,64.0,0,37.5
+NT-10168,2025-12-31,Notebook Pack of 5,Office,South,R. Stone,24,14.0,0,6.1
+NT-10169,2025-12-31,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0,6.1
+NT-10170,2026-01-01,Notebook Pack of 5,Office,North,J. Mills,6,14.0,0,6.1
+NT-10171,2026-01-01,Cotton Throw Blanket,Home,North,J. Mills,10,45.0,0.1,26.0
+NT-10172,2026-01-01,Glass Food Container Set,Kitchen,East,J. Mills,6,32.0,0.1,18.4
+NT-10173,2026-01-01,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0.15,7.3
+NT-10174,2026-01-02,Travel Backpack,Travel,North,J. Mills,4,64.0,0,37.5
+NT-10175,2026-01-02,Cotton Throw Blanket,Home,East,J. Mills,4,45.0,0,26.0
+NT-10176,2026-01-02,Packing Cube Set,Travel,East,J. Mills,10,29.0,0,14.8
+NT-10177,2026-01-03,Packing Cube Set,Travel,North,J. Mills,2,29.0,0.05,14.8
+NT-10178,2026-01-03,Glass Food Container Set,Kitchen,North,J. Mills,10,32.0,0,18.4
+NT-10179,2026-01-03,Travel Backpack,Travel,East,L. Brooks,6,64.0,0.05,37.5
+NT-10180,2026-01-03,Canvas Tote Bag,Travel,South,R. Stone,15,16.0,0,7.3
+NT-10181,2026-01-03,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0.1,6.1
+NT-10182,2026-01-03,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0,6.1
+NT-10183,2026-01-03,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0.1,9.2
+NT-10184,2026-01-04,Laptop Stand,Office,South,R. Stone,2,36.0,0,19.0
+NT-10185,2026-01-04,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-10186,2026-01-04,Steel Water Bottle,Kitchen,North,A. Carter,2,18.0,0,9.2
+NT-10187,2026-01-05,Wall Clock,Home,South,R. Stone,6,28.0,0,15.1
+NT-10188,2026-01-05,Packing Cube Set,Travel,North,A. Carter,10,29.0,0.05,14.8
+NT-10189,2026-01-06,Notebook Pack of 5,Office,West,T. Hayes,15,14.0,0,6.1
+NT-10190,2026-01-06,Laptop Stand,Office,East,L. Brooks,2,36.0,0,19.0
+NT-10191,2026-01-07,Wall Clock,Home,West,T. Hayes,15,28.0,0,15.1
+NT-10192,2026-01-07,Travel Backpack,Travel,East,L. Brooks,2,64.0,0.05,37.5
+NT-10193,2026-01-07,Wall Clock,Home,West,T. Hayes,6,28.0,0,15.1
+NT-10194,2026-01-07,LED Desk Lamp,Home,North,A. Carter,6,39.0,0,21.5
+NT-10195,2026-01-08,Laptop Stand,Office,South,R. Stone,24,36.0,0,19.0
+NT-10196,2026-01-08,Bamboo Cutting Board,Kitchen,East,J. Mills,4,24.0,0.05,12.9
+NT-10197,2026-01-08,Canvas Tote Bag,Travel,East,J. Mills,15,16.0,0,7.3
+NT-10198,2026-01-08,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0.1,7.3
+NT-10199,2026-01-08,Canvas Tote Bag,Travel,South,R. Stone,6,16.0,0,7.3
+NT-10200,2026-01-09,Laptop Stand,Office,North,J. Mills,4,36.0,0.05,19.0
+NT-10201,2026-01-09,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0.05,7.3
+NT-10202,2026-01-09,LED Desk Lamp,Home,North,A. Carter,15,39.0,0,21.5
+NT-10203,2026-01-09,Packing Cube Set,Travel,East,J. Mills,10,29.0,0.05,14.8
+NT-10204,2026-01-10,LED Desk Lamp,Home,East,J. Mills,6,39.0,0.05,21.5
+NT-10205,2026-01-10,Travel Backpack,Travel,West,T. Hayes,10,64.0,0,37.5
+NT-10206,2026-01-10,LED Desk Lamp,Home,South,R. Stone,10,39.0,0,21.5
+NT-10207,2026-01-10,LED Desk Lamp,Home,North,J. Mills,2,39.0,0,21.5
+NT-10208,2026-01-11,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-10209,2026-01-11,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0,9.2
+NT-10210,2026-01-12,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-10211,2026-01-12,Cotton Throw Blanket,Home,West,T. Hayes,2,45.0,0,26.0
+NT-10212,2026-01-12,Laptop Stand,Office,East,J. Mills,2,36.0,0.1,19.0
+NT-10213,2026-01-12,Glass Food Container Set,Kitchen,East,L. Brooks,15,32.0,0.05,18.4
+NT-10214,2026-01-12,Steel Water Bottle,Kitchen,East,J. Mills,2,18.0,0,9.2
+NT-10215,2026-01-13,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0,7.3
+NT-10216,2026-01-13,Notebook Pack of 5,Office,East,L. Brooks,15,14.0,0,6.1
+NT-10217,2026-01-14,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-10218,2026-01-14,Travel Backpack,Travel,South,R. Stone,6,64.0,0.05,37.5
+NT-10219,2026-01-14,Canvas Tote Bag,Travel,North,A. Carter,10,16.0,0,7.3
+NT-10220,2026-01-14,Glass Food Container Set,Kitchen,East,L. Brooks,4,32.0,0,18.4
+NT-10221,2026-01-14,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0,7.3
+NT-10222,2026-01-15,Cotton Throw Blanket,Home,West,T. Hayes,4,45.0,0.05,26.0
+NT-10223,2026-01-15,LED Desk Lamp,Home,North,J. Mills,4,39.0,0,21.5
+NT-10224,2026-01-15,Laptop Stand,Office,West,T. Hayes,10,36.0,0,19.0
+NT-10225,2026-01-15,LED Desk Lamp,Home,East,L. Brooks,4,39.0,0,21.5
+NT-10226,2026-01-15,Glass Food Container Set,Kitchen,North,J. Mills,6,32.0,0,18.4
+NT-10227,2026-01-16,Packing Cube Set,Travel,South,R. Stone,6,29.0,0,14.8
+NT-10228,2026-01-16,Travel Backpack,Travel,East,J. Mills,15,64.0,0,37.5
+NT-10229,2026-01-16,LED Desk Lamp,Home,East,L. Brooks,15,39.0,0,21.5
+NT-10230,2026-01-16,Wall Clock,Home,West,T. Hayes,4,28.0,0,15.1
+NT-10231,2026-01-17,Travel Backpack,Travel,West,T. Hayes,6,64.0,0,37.5
+NT-10232,2026-01-17,Bamboo Cutting Board,Kitchen,West,T. Hayes,15,24.0,0,12.9
+NT-10233,2026-01-17,Wall Clock,Home,West,T. Hayes,15,28.0,0,15.1
+NT-10234,2026-01-17,Travel Backpack,Travel,North,J. Mills,2,64.0,0,37.5
+NT-10235,2026-01-17,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-10236,2026-01-18,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0,6.1
+NT-10237,2026-01-18,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0,6.1
+NT-10238,2026-01-18,Notebook Pack of 5,Office,South,R. Stone,6,14.0,0.05,6.1
+NT-10239,2026-01-18,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0.1,6.1
+NT-10240,2026-01-19,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0.05,9.2
+NT-10241,2026-01-19,Cotton Throw Blanket,Home,East,J. Mills,24,45.0,0,26.0
+NT-10242,2026-01-19,Glass Food Container Set,Kitchen,North,A. Carter,4,32.0,0,18.4
+NT-10243,2026-01-19,Travel Backpack,Travel,North,A. Carter,10,64.0,0,37.5
+NT-10244,2026-01-20,Canvas Tote Bag,Travel,East,L. Brooks,10,16.0,0,7.3
+NT-10245,2026-01-20,LED Desk Lamp,Home,South,R. Stone,10,39.0,0,21.5
+NT-10246,2026-01-20,Glass Food Container Set,Kitchen,South,R. Stone,15,32.0,0,18.4
+NT-10247,2026-01-21,Desk Organizer,Office,East,J. Mills,4,22.0,0,11.4
+NT-10248,2026-01-21,Desk Organizer,Office,East,J. Mills,6,22.0,0.1,11.4
+NT-10249,2026-01-21,Desk Organizer,Office,North,J. Mills,4,22.0,0.05,11.4
+NT-10250,2026-01-21,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0,18.4
+NT-10251,2026-01-21,Travel Backpack,Travel,West,T. Hayes,10,64.0,0.05,37.5
+NT-10252,2026-01-22,Laptop Stand,Office,East,L. Brooks,10,36.0,0.1,19.0
+NT-10253,2026-01-22,Laptop Stand,Office,East,J. Mills,2,36.0,0.05,19.0
+NT-10254,2026-01-22,LED Desk Lamp,Home,East,L. Brooks,4,39.0,0,21.5
+NT-10255,2026-01-23,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0.05,6.1
+NT-10256,2026-01-23,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0,9.2
+NT-10257,2026-01-23,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-10258,2026-01-23,Canvas Tote Bag,Travel,South,R. Stone,6,16.0,0,7.3
+NT-10259,2026-01-23,Cotton Throw Blanket,Home,East,L. Brooks,10,45.0,0,26.0
+NT-10260,2026-01-23,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0.05,9.2
+NT-10261,2026-01-24,Desk Organizer,Office,East,L. Brooks,6,22.0,0,11.4
+NT-10262,2026-01-24,Desk Organizer,Office,East,J. Mills,4,22.0,0,11.4
+NT-10263,2026-01-24,Cotton Throw Blanket,Home,North,A. Carter,4,45.0,0.15,26.0
+NT-10264,2026-01-24,Laptop Stand,Office,East,L. Brooks,15,36.0,0.15,19.0
+NT-10265,2026-01-24,Cotton Throw Blanket,Home,North,A. Carter,4,45.0,0,26.0
+NT-10266,2026-01-25,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-10267,2026-01-25,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-10268,2026-01-26,Glass Food Container Set,Kitchen,South,R. Stone,15,32.0,0,18.4
+NT-10269,2026-01-26,LED Desk Lamp,Home,South,R. Stone,15,39.0,0,21.5
+NT-10270,2026-01-26,Travel Backpack,Travel,South,R. Stone,6,64.0,0,37.5
+NT-10271,2026-01-26,Bamboo Cutting Board,Kitchen,East,J. Mills,6,24.0,0.1,12.9
+NT-10272,2026-01-27,Canvas Tote Bag,Travel,East,L. Brooks,6,16.0,0,7.3
+NT-10273,2026-01-27,Glass Food Container Set,Kitchen,West,T. Hayes,10,32.0,0.1,18.4
+NT-10274,2026-01-27,Glass Food Container Set,Kitchen,North,A. Carter,24,32.0,0.05,18.4
+NT-10275,2026-01-27,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0,9.2
+NT-10276,2026-01-28,Notebook Pack of 5,Office,North,J. Mills,24,14.0,0.1,6.1
+NT-10277,2026-01-28,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0,6.1
+NT-10278,2026-01-28,LED Desk Lamp,Home,South,R. Stone,10,39.0,0,21.5
+NT-10279,2026-01-28,Laptop Stand,Office,East,L. Brooks,24,36.0,0.05,19.0
+NT-10280,2026-01-29,Notebook Pack of 5,Office,North,A. Carter,2,14.0,0,6.1
+NT-10281,2026-01-30,Travel Backpack,Travel,East,J. Mills,4,64.0,0.05,37.5
+NT-10282,2026-01-30,Desk Organizer,Office,South,R. Stone,6,22.0,0,11.4
+NT-10283,2026-01-30,Steel Water Bottle,Kitchen,East,L. Brooks,2,18.0,0.05,9.2
+NT-10284,2026-01-30,Desk Organizer,Office,North,J. Mills,4,22.0,0,11.4
+NT-10285,2026-01-30,Desk Organizer,Office,North,A. Carter,6,22.0,0.1,11.4
+NT-10286,2026-01-30,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0,6.1
+NT-10287,2026-01-31,Travel Backpack,Travel,North,J. Mills,2,64.0,0,37.5
+NT-10288,2026-01-31,Bamboo Cutting Board,Kitchen,West,T. Hayes,10,24.0,0,12.9
+NT-10289,2026-02-01,Canvas Tote Bag,Travel,South,R. Stone,15,16.0,0,7.3
+NT-10290,2026-02-01,Travel Backpack,Travel,West,T. Hayes,6,64.0,0.1,37.5
+NT-10291,2026-02-02,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0,12.9
+NT-10292,2026-02-02,Notebook Pack of 5,Office,East,L. Brooks,4,14.0,0,6.1
+NT-10293,2026-02-02,Travel Backpack,Travel,South,R. Stone,2,64.0,0,37.5
+NT-10294,2026-02-03,Desk Organizer,Office,East,J. Mills,4,22.0,0,11.4
+NT-10295,2026-02-03,Laptop Stand,Office,East,J. Mills,15,36.0,0,19.0
+NT-10296,2026-02-03,Glass Food Container Set,Kitchen,West,T. Hayes,2,32.0,0.05,18.4
+NT-10297,2026-02-03,Travel Backpack,Travel,North,A. Carter,15,64.0,0.05,37.5
+NT-10298,2026-02-04,Travel Backpack,Travel,East,J. Mills,2,64.0,0.05,37.5
+NT-10299,2026-02-04,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0.05,12.9
+NT-10300,2026-02-04,Steel Water Bottle,Kitchen,South,R. Stone,2,18.0,0.1,9.2
+NT-10301,2026-02-04,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0,6.1
+NT-10302,2026-02-04,Glass Food Container Set,Kitchen,South,R. Stone,4,32.0,0.05,18.4
+NT-10303,2026-02-05,Steel Water Bottle,Kitchen,North,A. Carter,2,18.0,0.15,9.2
+NT-10304,2026-02-05,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0,9.2
+NT-10305,2026-02-05,Steel Water Bottle,Kitchen,South,R. Stone,4,18.0,0,9.2
+NT-10306,2026-02-05,Canvas Tote Bag,Travel,North,A. Carter,24,16.0,0,7.3
+NT-10307,2026-02-06,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0.05,6.1
+NT-10308,2026-02-06,Packing Cube Set,Travel,North,A. Carter,24,29.0,0.05,14.8
+NT-10309,2026-02-06,Canvas Tote Bag,Travel,West,T. Hayes,4,16.0,0.05,7.3
+NT-10310,2026-02-06,Packing Cube Set,Travel,East,J. Mills,6,29.0,0,14.8
+NT-10311,2026-02-07,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0,12.9
+NT-10312,2026-02-07,Bamboo Cutting Board,Kitchen,South,R. Stone,15,24.0,0,12.9
+NT-10313,2026-02-07,Desk Organizer,Office,East,J. Mills,4,22.0,0.05,11.4
+NT-10314,2026-02-07,Wall Clock,Home,South,R. Stone,15,28.0,0.1,15.1
+NT-10315,2026-02-07,Laptop Stand,Office,North,A. Carter,6,36.0,0,19.0
+NT-10316,2026-02-08,Cotton Throw Blanket,Home,North,J. Mills,4,45.0,0,26.0
+NT-10317,2026-02-08,Laptop Stand,Office,North,J. Mills,4,36.0,0,19.0
+NT-10318,2026-02-09,Canvas Tote Bag,Travel,East,L. Brooks,6,16.0,0.1,7.3
+NT-10319,2026-02-09,Laptop Stand,Office,North,J. Mills,4,36.0,0,19.0
+NT-10320,2026-02-09,Canvas Tote Bag,Travel,South,R. Stone,15,16.0,0,7.3
+NT-10321,2026-02-09,Steel Water Bottle,Kitchen,South,R. Stone,10,18.0,0.1,9.2
+NT-10322,2026-02-10,Canvas Tote Bag,Travel,South,R. Stone,6,16.0,0,7.3
+NT-10323,2026-02-10,Notebook Pack of 5,Office,South,R. Stone,6,14.0,0,6.1
+NT-10324,2026-02-10,Steel Water Bottle,Kitchen,East,L. Brooks,2,18.0,0.1,9.2
+NT-10325,2026-02-10,Glass Food Container Set,Kitchen,South,R. Stone,2,32.0,0.05,18.4
+NT-10326,2026-02-10,Packing Cube Set,Travel,South,R. Stone,4,29.0,0.1,14.8
+NT-10327,2026-02-11,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-10328,2026-02-11,Bamboo Cutting Board,Kitchen,South,R. Stone,4,24.0,0,12.9
+NT-10329,2026-02-11,Laptop Stand,Office,West,T. Hayes,24,36.0,0,19.0
+NT-10330,2026-02-12,Notebook Pack of 5,Office,North,A. Carter,24,14.0,0,6.1
+NT-10331,2026-02-12,Steel Water Bottle,Kitchen,South,R. Stone,4,18.0,0,9.2
+NT-10332,2026-02-13,Wall Clock,Home,South,R. Stone,4,28.0,0,15.1
+NT-10333,2026-02-13,Glass Food Container Set,Kitchen,South,R. Stone,15,32.0,0,18.4
+NT-10334,2026-02-13,Bamboo Cutting Board,Kitchen,North,J. Mills,15,24.0,0,12.9
+NT-10335,2026-02-13,Travel Backpack,Travel,West,T. Hayes,6,64.0,0.05,37.5
+NT-10336,2026-02-13,Travel Backpack,Travel,South,R. Stone,10,64.0,0.1,37.5
+NT-10337,2026-02-14,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0,9.2
+NT-10338,2026-02-14,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0.1,9.2
+NT-10339,2026-02-14,Bamboo Cutting Board,Kitchen,West,T. Hayes,15,24.0,0,12.9
+NT-10340,2026-02-14,Bamboo Cutting Board,Kitchen,East,L. Brooks,15,24.0,0,12.9
+NT-10341,2026-02-15,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0.05,6.1
+NT-10342,2026-02-15,Cotton Throw Blanket,Home,East,L. Brooks,6,45.0,0,26.0
+NT-10343,2026-02-15,Cotton Throw Blanket,Home,South,R. Stone,6,45.0,0,26.0
+NT-10344,2026-02-16,Cotton Throw Blanket,Home,North,A. Carter,6,45.0,0.05,26.0
+NT-10345,2026-02-16,Desk Organizer,Office,West,T. Hayes,4,22.0,0.15,11.4
+NT-10346,2026-02-16,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0.1,9.2
+NT-10347,2026-02-16,Notebook Pack of 5,Office,West,T. Hayes,4,14.0,0.05,6.1
+NT-10348,2026-02-17,Glass Food Container Set,Kitchen,East,L. Brooks,15,32.0,0,18.4
+NT-10349,2026-02-17,Travel Backpack,Travel,North,A. Carter,2,64.0,0.05,37.5
+NT-10350,2026-02-17,Wall Clock,Home,North,A. Carter,6,28.0,0.1,15.1
+NT-10351,2026-02-17,Packing Cube Set,Travel,South,R. Stone,6,29.0,0.1,14.8
+NT-10352,2026-02-17,Canvas Tote Bag,Travel,West,T. Hayes,2,16.0,0.15,7.3
+NT-10353,2026-02-18,Steel Water Bottle,Kitchen,North,J. Mills,10,18.0,0.1,9.2
+NT-10354,2026-02-18,Packing Cube Set,Travel,South,R. Stone,4,29.0,0.15,14.8
+NT-10355,2026-02-18,Packing Cube Set,Travel,South,R. Stone,6,29.0,0.05,14.8
+NT-10356,2026-02-18,Desk Organizer,Office,North,A. Carter,4,22.0,0,11.4
+NT-10357,2026-02-19,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0,6.1
+NT-10358,2026-02-19,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0,7.3
+NT-10359,2026-02-19,Packing Cube Set,Travel,East,L. Brooks,4,29.0,0.05,14.8
+NT-10360,2026-02-19,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0.1,18.4
+NT-10361,2026-02-20,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0,9.2
+NT-10362,2026-02-21,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0,9.2
+NT-10363,2026-02-21,Laptop Stand,Office,South,R. Stone,10,36.0,0.05,19.0
+NT-10364,2026-02-21,Desk Organizer,Office,North,J. Mills,4,22.0,0.05,11.4
+NT-10365,2026-02-21,Steel Water Bottle,Kitchen,East,J. Mills,10,18.0,0,9.2
+NT-10366,2026-02-22,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0.05,6.1
+NT-10367,2026-02-22,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0.05,9.2
+NT-10368,2026-02-22,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0.05,6.1
+NT-10369,2026-02-22,Glass Food Container Set,Kitchen,South,R. Stone,15,32.0,0,18.4
+NT-10370,2026-02-23,Wall Clock,Home,South,R. Stone,10,28.0,0,15.1
+NT-10371,2026-02-23,Steel Water Bottle,Kitchen,East,J. Mills,2,18.0,0,9.2
+NT-10372,2026-02-23,Steel Water Bottle,Kitchen,West,T. Hayes,2,18.0,0.1,9.2
+NT-10373,2026-02-23,Wall Clock,Home,East,J. Mills,24,28.0,0,15.1
+NT-10374,2026-02-23,Glass Food Container Set,Kitchen,West,T. Hayes,24,32.0,0.05,18.4
+NT-10375,2026-02-24,Travel Backpack,Travel,North,A. Carter,10,64.0,0.1,37.5
+NT-10376,2026-02-24,LED Desk Lamp,Home,South,R. Stone,15,39.0,0,21.5
+NT-10377,2026-02-24,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0,6.1
+NT-10378,2026-02-24,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0.1,12.9
+NT-10379,2026-02-25,Travel Backpack,Travel,West,T. Hayes,10,64.0,0.05,37.5
+NT-10380,2026-02-25,Packing Cube Set,Travel,South,R. Stone,6,29.0,0.1,14.8
+NT-10381,2026-02-25,Cotton Throw Blanket,Home,South,R. Stone,6,45.0,0,26.0
+NT-10382,2026-02-26,Cotton Throw Blanket,Home,East,J. Mills,6,45.0,0,26.0
+NT-10383,2026-02-26,Packing Cube Set,Travel,South,R. Stone,4,29.0,0,14.8
+NT-10384,2026-02-26,Desk Organizer,Office,South,R. Stone,10,22.0,0,11.4
+NT-10385,2026-02-26,Canvas Tote Bag,Travel,West,T. Hayes,6,16.0,0,7.3
+NT-10386,2026-02-27,Bamboo Cutting Board,Kitchen,South,R. Stone,4,24.0,0,12.9
+NT-10387,2026-02-27,Laptop Stand,Office,North,J. Mills,4,36.0,0.1,19.0
+NT-10388,2026-02-27,Glass Food Container Set,Kitchen,East,L. Brooks,10,32.0,0,18.4
+NT-10389,2026-02-27,Steel Water Bottle,Kitchen,North,A. Carter,15,18.0,0,9.2
+NT-10390,2026-02-28,Glass Food Container Set,Kitchen,South,R. Stone,2,32.0,0,18.4
+NT-10391,2026-02-28,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-10392,2026-03-01,Travel Backpack,Travel,West,T. Hayes,15,64.0,0,37.5
+NT-10393,2026-03-01,Desk Organizer,Office,East,L. Brooks,6,22.0,0.15,11.4
+NT-10394,2026-03-02,Canvas Tote Bag,Travel,North,A. Carter,24,16.0,0,7.3
+NT-10395,2026-03-02,LED Desk Lamp,Home,North,J. Mills,6,39.0,0,21.5
+NT-10396,2026-03-02,Laptop Stand,Office,North,J. Mills,6,36.0,0.05,19.0
+NT-10397,2026-03-02,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0,6.1
+NT-10398,2026-03-03,Travel Backpack,Travel,North,A. Carter,24,64.0,0.1,37.5
+NT-10399,2026-03-03,Packing Cube Set,Travel,West,T. Hayes,6,29.0,0,14.8
+NT-10400,2026-03-03,Desk Organizer,Office,North,A. Carter,4,22.0,0.1,11.4
+NT-10401,2026-03-03,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-10402,2026-03-03,Packing Cube Set,Travel,West,T. Hayes,24,29.0,0.1,14.8
+NT-10403,2026-03-04,Glass Food Container Set,Kitchen,East,L. Brooks,15,32.0,0,18.4
+NT-10404,2026-03-04,LED Desk Lamp,Home,East,J. Mills,10,39.0,0,21.5
+NT-10405,2026-03-04,Desk Organizer,Office,North,J. Mills,24,22.0,0,11.4
+NT-10406,2026-03-04,Bamboo Cutting Board,Kitchen,East,L. Brooks,24,24.0,0,12.9
+NT-10407,2026-03-04,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-10408,2026-03-05,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0.1,6.1
+NT-10409,2026-03-05,Notebook Pack of 5,Office,West,T. Hayes,4,14.0,0.1,6.1
+NT-10410,2026-03-05,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0,6.1
+NT-10411,2026-03-05,Desk Organizer,Office,North,J. Mills,4,22.0,0,11.4
+NT-10412,2026-03-05,Wall Clock,Home,South,R. Stone,24,28.0,0.05,15.1
+NT-10413,2026-03-06,Glass Food Container Set,Kitchen,North,A. Carter,6,32.0,0,18.4
+NT-10414,2026-03-06,Cotton Throw Blanket,Home,West,T. Hayes,6,45.0,0,26.0
+NT-10415,2026-03-06,Bamboo Cutting Board,Kitchen,West,T. Hayes,2,24.0,0.05,12.9
+NT-10416,2026-03-06,Bamboo Cutting Board,Kitchen,East,J. Mills,6,24.0,0,12.9
+NT-10417,2026-03-07,Glass Food Container Set,Kitchen,West,T. Hayes,2,32.0,0.15,18.4
+NT-10418,2026-03-07,Canvas Tote Bag,Travel,East,L. Brooks,10,16.0,0,7.3
+NT-10419,2026-03-07,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0,6.1
+NT-10420,2026-03-07,LED Desk Lamp,Home,East,L. Brooks,10,39.0,0,21.5
+NT-10421,2026-03-08,Glass Food Container Set,Kitchen,East,L. Brooks,6,32.0,0.1,18.4
+NT-10422,2026-03-08,LED Desk Lamp,Home,West,T. Hayes,6,39.0,0,21.5
+NT-10423,2026-03-09,Packing Cube Set,Travel,West,T. Hayes,6,29.0,0.05,14.8
+NT-10424,2026-03-09,Glass Food Container Set,Kitchen,South,R. Stone,10,32.0,0,18.4
+NT-10425,2026-03-09,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0.1,9.2
+NT-10426,2026-03-09,Laptop Stand,Office,South,R. Stone,2,36.0,0.05,19.0
+NT-10427,2026-03-10,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0.1,9.2
+NT-10428,2026-03-10,Laptop Stand,Office,North,J. Mills,4,36.0,0.05,19.0
+NT-10429,2026-03-10,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0.05,7.3
+NT-10430,2026-03-10,Wall Clock,Home,East,J. Mills,4,28.0,0,15.1
+NT-10431,2026-03-11,Travel Backpack,Travel,South,R. Stone,2,64.0,0,37.5
+NT-10432,2026-03-11,LED Desk Lamp,Home,North,J. Mills,24,39.0,0,21.5
+NT-10433,2026-03-11,Laptop Stand,Office,North,A. Carter,2,36.0,0,19.0
+NT-10434,2026-03-12,Notebook Pack of 5,Office,South,R. Stone,2,14.0,0.05,6.1
+NT-10435,2026-03-12,Bamboo Cutting Board,Kitchen,South,R. Stone,24,24.0,0,12.9
+NT-10436,2026-03-12,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-10437,2026-03-12,Canvas Tote Bag,Travel,East,L. Brooks,24,16.0,0,7.3
+NT-10438,2026-03-13,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-10439,2026-03-13,Glass Food Container Set,Kitchen,North,A. Carter,6,32.0,0.05,18.4
+NT-10440,2026-03-14,Travel Backpack,Travel,South,R. Stone,6,64.0,0,37.5
+NT-10441,2026-03-14,Steel Water Bottle,Kitchen,South,R. Stone,24,18.0,0.1,9.2
+NT-10442,2026-03-14,Steel Water Bottle,Kitchen,South,R. Stone,15,18.0,0.15,9.2
+NT-10443,2026-03-15,Wall Clock,Home,South,R. Stone,6,28.0,0,15.1
+NT-10444,2026-03-15,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0.05,6.1
+NT-10445,2026-03-16,Desk Organizer,Office,North,J. Mills,15,22.0,0,11.4
+NT-10446,2026-03-16,LED Desk Lamp,Home,East,J. Mills,24,39.0,0,21.5
+NT-10447,2026-03-16,Bamboo Cutting Board,Kitchen,East,L. Brooks,15,24.0,0,12.9
+NT-10448,2026-03-16,Desk Organizer,Office,North,J. Mills,24,22.0,0,11.4
+NT-10449,2026-03-16,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0.05,6.1
+NT-10450,2026-03-17,Notebook Pack of 5,Office,East,L. Brooks,2,14.0,0.05,6.1
+NT-10451,2026-03-17,LED Desk Lamp,Home,South,R. Stone,2,39.0,0,21.5
+NT-10452,2026-03-17,Canvas Tote Bag,Travel,North,J. Mills,6,16.0,0.1,7.3
+NT-10453,2026-03-17,LED Desk Lamp,Home,North,J. Mills,6,39.0,0,21.5
+NT-10454,2026-03-18,Bamboo Cutting Board,Kitchen,South,R. Stone,2,24.0,0,12.9
+NT-10455,2026-03-18,Desk Organizer,Office,North,A. Carter,24,22.0,0.05,11.4
+NT-10456,2026-03-18,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0.05,9.2
+NT-10457,2026-03-19,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0.05,6.1
+NT-10458,2026-03-19,LED Desk Lamp,Home,South,R. Stone,2,39.0,0,21.5
+NT-10459,2026-03-19,Steel Water Bottle,Kitchen,West,T. Hayes,2,18.0,0.05,9.2
+NT-10460,2026-03-19,Cotton Throw Blanket,Home,West,T. Hayes,6,45.0,0,26.0
+NT-10461,2026-03-19,Wall Clock,Home,South,R. Stone,6,28.0,0,15.1
+NT-10462,2026-03-19,Cotton Throw Blanket,Home,East,L. Brooks,2,45.0,0,26.0
+NT-10463,2026-03-20,Laptop Stand,Office,North,J. Mills,24,36.0,0,19.0
+NT-10464,2026-03-20,Canvas Tote Bag,Travel,North,J. Mills,6,16.0,0.1,7.3
+NT-10465,2026-03-21,Cotton Throw Blanket,Home,North,J. Mills,4,45.0,0.05,26.0
+NT-10466,2026-03-21,Steel Water Bottle,Kitchen,North,A. Carter,24,18.0,0,9.2
+NT-10467,2026-03-21,Notebook Pack of 5,Office,East,L. Brooks,6,14.0,0,6.1
+NT-10468,2026-03-21,Cotton Throw Blanket,Home,West,T. Hayes,24,45.0,0.15,26.0
+NT-10469,2026-03-21,LED Desk Lamp,Home,East,J. Mills,24,39.0,0.1,21.5
+NT-10470,2026-03-22,LED Desk Lamp,Home,West,T. Hayes,4,39.0,0,21.5
+NT-10471,2026-03-22,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0,9.2
+NT-10472,2026-03-23,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0.05,6.1
+NT-10473,2026-03-23,Wall Clock,Home,South,R. Stone,10,28.0,0,15.1
+NT-10474,2026-03-23,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0,9.2
+NT-10475,2026-03-23,Cotton Throw Blanket,Home,West,T. Hayes,24,45.0,0.05,26.0
+NT-10476,2026-03-24,LED Desk Lamp,Home,North,J. Mills,10,39.0,0,21.5
+NT-10477,2026-03-24,Laptop Stand,Office,South,R. Stone,4,36.0,0.05,19.0
+NT-10478,2026-03-24,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0,6.1
+NT-10479,2026-03-24,Bamboo Cutting Board,Kitchen,East,L. Brooks,6,24.0,0.15,12.9
+NT-10480,2026-03-24,Desk Organizer,Office,North,J. Mills,6,22.0,0,11.4
+NT-10481,2026-03-25,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0,9.2
+NT-10482,2026-03-25,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0.1,6.1
+NT-10483,2026-03-25,Desk Organizer,Office,West,T. Hayes,2,22.0,0,11.4
+NT-10484,2026-03-25,Laptop Stand,Office,North,J. Mills,10,36.0,0,19.0
+NT-10485,2026-03-25,Laptop Stand,Office,South,R. Stone,2,36.0,0,19.0
+NT-10486,2026-03-26,Canvas Tote Bag,Travel,East,J. Mills,15,16.0,0,7.3
+NT-10487,2026-03-26,LED Desk Lamp,Home,East,L. Brooks,2,39.0,0,21.5
+NT-10488,2026-03-26,Laptop Stand,Office,North,A. Carter,2,36.0,0,19.0
+NT-10489,2026-03-26,Desk Organizer,Office,North,J. Mills,10,22.0,0.15,11.4
+NT-10490,2026-03-26,Laptop Stand,Office,West,T. Hayes,2,36.0,0,19.0
+NT-10491,2026-03-27,Canvas Tote Bag,Travel,East,J. Mills,15,16.0,0.1,7.3
+NT-10492,2026-03-27,Bamboo Cutting Board,Kitchen,East,J. Mills,15,24.0,0,12.9
+NT-10493,2026-03-27,Packing Cube Set,Travel,North,A. Carter,6,29.0,0,14.8
+NT-10494,2026-03-27,Canvas Tote Bag,Travel,South,R. Stone,4,16.0,0,7.3
+NT-10495,2026-03-28,Canvas Tote Bag,Travel,North,A. Carter,15,16.0,0,7.3
+NT-10496,2026-03-28,Travel Backpack,Travel,North,J. Mills,6,64.0,0,37.5
+NT-10497,2026-03-28,Bamboo Cutting Board,Kitchen,North,J. Mills,24,24.0,0.1,12.9
+NT-10498,2026-03-28,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0,6.1
+NT-10499,2026-03-29,Desk Organizer,Office,North,J. Mills,6,22.0,0,11.4
+NT-10500,2026-03-29,Steel Water Bottle,Kitchen,West,T. Hayes,4,18.0,0,9.2
+NT-10501,2026-03-29,Notebook Pack of 5,Office,North,A. Carter,2,14.0,0.05,6.1
+NT-10502,2026-03-30,Desk Organizer,Office,East,L. Brooks,2,22.0,0,11.4
+NT-10503,2026-03-30,Packing Cube Set,Travel,East,L. Brooks,10,29.0,0,14.8
+NT-10504,2026-03-30,Cotton Throw Blanket,Home,East,L. Brooks,4,45.0,0,26.0
+NT-10505,2026-03-31,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-10506,2026-03-31,LED Desk Lamp,Home,North,A. Carter,15,39.0,0,21.5
+NT-10507,2026-03-31,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0,7.3
+NT-10508,2026-03-31,Steel Water Bottle,Kitchen,East,L. Brooks,15,18.0,0.05,9.2
+NT-10509,2026-04-01,Wall Clock,Home,East,J. Mills,2,28.0,0,15.1
+NT-10510,2026-04-01,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0.15,6.1
+NT-10511,2026-04-01,Canvas Tote Bag,Travel,North,A. Carter,10,16.0,0,7.3
+NT-10512,2026-04-01,Laptop Stand,Office,North,J. Mills,4,36.0,0,19.0
+NT-10513,2026-04-02,Bamboo Cutting Board,Kitchen,West,T. Hayes,2,24.0,0,12.9
+NT-10514,2026-04-02,Steel Water Bottle,Kitchen,East,L. Brooks,15,18.0,0.1,9.2
+NT-10515,2026-04-02,Laptop Stand,Office,North,J. Mills,6,36.0,0.1,19.0
+NT-10516,2026-04-02,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0,7.3
+NT-10517,2026-04-03,Bamboo Cutting Board,Kitchen,West,T. Hayes,10,24.0,0,12.9
+NT-10518,2026-04-03,Travel Backpack,Travel,South,R. Stone,15,64.0,0,37.5
+NT-10519,2026-04-03,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0,6.1
+NT-10520,2026-04-03,Glass Food Container Set,Kitchen,East,L. Brooks,2,32.0,0.1,18.4
+NT-10521,2026-04-03,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0,7.3
+NT-10522,2026-04-03,Travel Backpack,Travel,North,A. Carter,4,64.0,0.05,37.5
+NT-10523,2026-04-04,Notebook Pack of 5,Office,South,R. Stone,2,14.0,0,6.1
+NT-10524,2026-04-04,LED Desk Lamp,Home,East,L. Brooks,2,39.0,0,21.5
+NT-10525,2026-04-04,Steel Water Bottle,Kitchen,South,R. Stone,2,18.0,0,9.2
+NT-10526,2026-04-04,Notebook Pack of 5,Office,West,T. Hayes,4,14.0,0,6.1
+NT-10527,2026-04-04,LED Desk Lamp,Home,North,A. Carter,2,39.0,0.15,21.5
+NT-10528,2026-04-05,Steel Water Bottle,Kitchen,West,T. Hayes,24,18.0,0,9.2
+NT-10529,2026-04-05,Travel Backpack,Travel,East,L. Brooks,10,64.0,0.05,37.5
+NT-10530,2026-04-05,LED Desk Lamp,Home,North,A. Carter,2,39.0,0,21.5
+NT-10531,2026-04-06,Laptop Stand,Office,North,J. Mills,10,36.0,0.05,19.0
+NT-10532,2026-04-06,LED Desk Lamp,Home,West,T. Hayes,4,39.0,0,21.5
+NT-10533,2026-04-06,Desk Organizer,Office,East,L. Brooks,2,22.0,0,11.4
+NT-10534,2026-04-06,Steel Water Bottle,Kitchen,East,L. Brooks,6,18.0,0.05,9.2
+NT-10535,2026-04-06,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0.05,9.2
+NT-10536,2026-04-07,Cotton Throw Blanket,Home,West,T. Hayes,10,45.0,0,26.0
+NT-10537,2026-04-07,Bamboo Cutting Board,Kitchen,North,J. Mills,10,24.0,0.1,12.9
+NT-10538,2026-04-07,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0,7.3
+NT-10539,2026-04-07,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0.1,9.2
+NT-10540,2026-04-08,Canvas Tote Bag,Travel,West,T. Hayes,10,16.0,0,7.3
+NT-10541,2026-04-08,Laptop Stand,Office,East,L. Brooks,6,36.0,0,19.0
+NT-10542,2026-04-08,Desk Organizer,Office,North,A. Carter,4,22.0,0,11.4
+NT-10543,2026-04-08,Glass Food Container Set,Kitchen,North,J. Mills,24,32.0,0,18.4
+NT-10544,2026-04-08,Laptop Stand,Office,North,J. Mills,4,36.0,0,19.0
+NT-10545,2026-04-09,Bamboo Cutting Board,Kitchen,East,L. Brooks,4,24.0,0,12.9
+NT-10546,2026-04-09,Travel Backpack,Travel,East,L. Brooks,4,64.0,0,37.5
+NT-10547,2026-04-09,Desk Organizer,Office,South,R. Stone,4,22.0,0.1,11.4
+NT-10548,2026-04-09,Laptop Stand,Office,North,J. Mills,24,36.0,0,19.0
+NT-10549,2026-04-09,Desk Organizer,Office,West,T. Hayes,15,22.0,0.1,11.4
+NT-10550,2026-04-10,Wall Clock,Home,North,J. Mills,6,28.0,0.15,15.1
+NT-10551,2026-04-10,Desk Organizer,Office,East,J. Mills,2,22.0,0,11.4
+NT-10552,2026-04-10,Cotton Throw Blanket,Home,South,R. Stone,6,45.0,0,26.0
+NT-10553,2026-04-10,LED Desk Lamp,Home,South,R. Stone,6,39.0,0.1,21.5
+NT-10554,2026-04-11,Desk Organizer,Office,North,A. Carter,10,22.0,0,11.4
+NT-10555,2026-04-11,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0,6.1
+NT-10556,2026-04-11,Laptop Stand,Office,North,J. Mills,6,36.0,0.05,19.0
+NT-10557,2026-04-11,Desk Organizer,Office,North,A. Carter,10,22.0,0,11.4
+NT-10558,2026-04-11,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0,7.3
+NT-10559,2026-04-11,Cotton Throw Blanket,Home,West,T. Hayes,15,45.0,0,26.0
+NT-10560,2026-04-12,Travel Backpack,Travel,East,L. Brooks,4,64.0,0,37.5
+NT-10561,2026-04-12,LED Desk Lamp,Home,South,R. Stone,15,39.0,0,21.5
+NT-10562,2026-04-13,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0,6.1
+NT-10563,2026-04-13,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0,6.1
+NT-10564,2026-04-13,Bamboo Cutting Board,Kitchen,South,R. Stone,15,24.0,0,12.9
+NT-10565,2026-04-13,Canvas Tote Bag,Travel,East,L. Brooks,2,16.0,0,7.3
+NT-10566,2026-04-13,Steel Water Bottle,Kitchen,North,A. Carter,10,18.0,0,9.2
+NT-10567,2026-04-14,Bamboo Cutting Board,Kitchen,West,T. Hayes,2,24.0,0.1,12.9
+NT-10568,2026-04-14,Desk Organizer,Office,North,J. Mills,15,22.0,0,11.4
+NT-10569,2026-04-14,Canvas Tote Bag,Travel,West,T. Hayes,10,16.0,0,7.3
+NT-10570,2026-04-14,Travel Backpack,Travel,East,J. Mills,4,64.0,0.15,37.5
+NT-10571,2026-04-14,Cotton Throw Blanket,Home,West,T. Hayes,15,45.0,0,26.0
+NT-10572,2026-04-14,Glass Food Container Set,Kitchen,North,A. Carter,10,32.0,0,18.4
+NT-10573,2026-04-15,Steel Water Bottle,Kitchen,East,L. Brooks,4,18.0,0,9.2
+NT-10574,2026-04-15,Desk Organizer,Office,West,T. Hayes,10,22.0,0.1,11.4
+NT-10575,2026-04-16,Glass Food Container Set,Kitchen,North,J. Mills,6,32.0,0,18.4
+NT-10576,2026-04-16,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0,7.3
+NT-10577,2026-04-16,Packing Cube Set,Travel,West,T. Hayes,6,29.0,0,14.8
+NT-10578,2026-04-16,Glass Food Container Set,Kitchen,West,T. Hayes,4,32.0,0,18.4
+NT-10579,2026-04-16,Cotton Throw Blanket,Home,East,L. Brooks,10,45.0,0,26.0
+NT-10580,2026-04-16,Steel Water Bottle,Kitchen,North,J. Mills,10,18.0,0,9.2
+NT-10581,2026-04-17,Laptop Stand,Office,East,L. Brooks,2,36.0,0,19.0
+NT-10582,2026-04-17,Bamboo Cutting Board,Kitchen,West,T. Hayes,2,24.0,0,12.9
+NT-10583,2026-04-17,Bamboo Cutting Board,Kitchen,East,L. Brooks,6,24.0,0,12.9
+NT-10584,2026-04-18,Steel Water Bottle,Kitchen,East,J. Mills,2,18.0,0,9.2
+NT-10585,2026-04-18,LED Desk Lamp,Home,North,J. Mills,2,39.0,0.1,21.5
+NT-10586,2026-04-19,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0.05,9.2
+NT-10587,2026-04-19,Laptop Stand,Office,North,J. Mills,4,36.0,0.05,19.0
+NT-10588,2026-04-20,LED Desk Lamp,Home,West,T. Hayes,4,39.0,0,21.5
+NT-10589,2026-04-20,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0.05,6.1
+NT-10590,2026-04-20,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0,9.2
+NT-10591,2026-04-20,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-10592,2026-04-21,Travel Backpack,Travel,East,L. Brooks,10,64.0,0,37.5
+NT-10593,2026-04-21,Steel Water Bottle,Kitchen,West,T. Hayes,24,18.0,0,9.2
+NT-10594,2026-04-21,Wall Clock,Home,East,J. Mills,6,28.0,0.05,15.1
+NT-10595,2026-04-21,Steel Water Bottle,Kitchen,West,T. Hayes,2,18.0,0.05,9.2
+NT-10596,2026-04-22,Glass Food Container Set,Kitchen,North,J. Mills,15,32.0,0.15,18.4
+NT-10597,2026-04-22,Cotton Throw Blanket,Home,South,R. Stone,4,45.0,0.15,26.0
+NT-10598,2026-04-22,LED Desk Lamp,Home,East,L. Brooks,6,39.0,0,21.5
+NT-10599,2026-04-22,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0,9.2
+NT-10600,2026-04-22,Packing Cube Set,Travel,West,T. Hayes,24,29.0,0,14.8
+NT-10601,2026-04-22,Notebook Pack of 5,Office,South,R. Stone,6,14.0,0.05,6.1
+NT-10602,2026-04-22,Laptop Stand,Office,North,J. Mills,6,36.0,0,19.0
+NT-10603,2026-04-22,Laptop Stand,Office,West,T. Hayes,15,36.0,0,19.0
+NT-10604,2026-04-23,Cotton Throw Blanket,Home,East,J. Mills,2,45.0,0,26.0
+NT-10605,2026-04-23,Notebook Pack of 5,Office,West,T. Hayes,15,14.0,0.1,6.1
+NT-10606,2026-04-24,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0.15,6.1
+NT-10607,2026-04-24,Glass Food Container Set,Kitchen,West,T. Hayes,4,32.0,0.1,18.4
+NT-10608,2026-04-24,Laptop Stand,Office,South,R. Stone,4,36.0,0,19.0
+NT-10609,2026-04-24,Steel Water Bottle,Kitchen,East,L. Brooks,6,18.0,0,9.2
+NT-10610,2026-04-25,Bamboo Cutting Board,Kitchen,North,J. Mills,10,24.0,0.1,12.9
+NT-10611,2026-04-25,Bamboo Cutting Board,Kitchen,West,T. Hayes,10,24.0,0.05,12.9
+NT-10612,2026-04-25,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-10613,2026-04-25,Bamboo Cutting Board,Kitchen,South,R. Stone,6,24.0,0,12.9
+NT-10614,2026-04-25,LED Desk Lamp,Home,East,J. Mills,15,39.0,0,21.5
+NT-10615,2026-04-26,Canvas Tote Bag,Travel,North,A. Carter,2,16.0,0.1,7.3
+NT-10616,2026-04-26,Laptop Stand,Office,North,A. Carter,15,36.0,0,19.0
+NT-10617,2026-04-27,Canvas Tote Bag,Travel,North,J. Mills,15,16.0,0,7.3
+NT-10618,2026-04-27,Notebook Pack of 5,Office,East,L. Brooks,4,14.0,0.05,6.1
+NT-10619,2026-04-27,Laptop Stand,Office,North,A. Carter,4,36.0,0,19.0
+NT-10620,2026-04-27,Glass Food Container Set,Kitchen,North,J. Mills,4,32.0,0,18.4
+NT-10621,2026-04-28,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0,6.1
+NT-10622,2026-04-28,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-10623,2026-04-28,Laptop Stand,Office,North,J. Mills,6,36.0,0.05,19.0
+NT-10624,2026-04-28,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-10625,2026-04-29,Notebook Pack of 5,Office,East,J. Mills,10,14.0,0.05,6.1
+NT-10626,2026-04-29,Laptop Stand,Office,South,R. Stone,4,36.0,0,19.0
+NT-10627,2026-04-29,Canvas Tote Bag,Travel,West,T. Hayes,10,16.0,0,7.3
+NT-10628,2026-04-29,Laptop Stand,Office,East,L. Brooks,10,36.0,0,19.0
+NT-10629,2026-04-30,Packing Cube Set,Travel,East,L. Brooks,4,29.0,0.1,14.8
+NT-10630,2026-04-30,Glass Food Container Set,Kitchen,West,T. Hayes,24,32.0,0,18.4
+NT-10631,2026-04-30,Glass Food Container Set,Kitchen,North,A. Carter,4,32.0,0,18.4
+NT-10632,2026-04-30,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-10633,2026-04-30,Notebook Pack of 5,Office,North,A. Carter,10,14.0,0,6.1
+NT-10634,2026-04-30,Canvas Tote Bag,Travel,South,R. Stone,24,16.0,0,7.3
+NT-10635,2026-04-30,Bamboo Cutting Board,Kitchen,East,L. Brooks,6,24.0,0.1,12.9
+NT-10636,2026-05-01,Glass Food Container Set,Kitchen,South,R. Stone,2,32.0,0,18.4
+NT-10637,2026-05-01,Bamboo Cutting Board,Kitchen,North,A. Carter,15,24.0,0,12.9
+NT-10638,2026-05-01,Laptop Stand,Office,South,R. Stone,2,36.0,0.1,19.0
+NT-10639,2026-05-01,Desk Organizer,Office,South,R. Stone,6,22.0,0.05,11.4
+NT-10640,2026-05-02,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-10641,2026-05-02,Laptop Stand,Office,South,R. Stone,4,36.0,0.05,19.0
+NT-10642,2026-05-02,Notebook Pack of 5,Office,East,J. Mills,2,14.0,0,6.1
+NT-10643,2026-05-02,Packing Cube Set,Travel,West,T. Hayes,2,29.0,0,14.8
+NT-10644,2026-05-02,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0,12.9
+NT-10645,2026-05-03,Cotton Throw Blanket,Home,North,J. Mills,15,45.0,0,26.0
+NT-10646,2026-05-03,Canvas Tote Bag,Travel,North,J. Mills,15,16.0,0,7.3
+NT-10647,2026-05-03,LED Desk Lamp,Home,North,J. Mills,4,39.0,0,21.5
+NT-10648,2026-05-04,Glass Food Container Set,Kitchen,North,J. Mills,10,32.0,0.05,18.4
+NT-10649,2026-05-04,Packing Cube Set,Travel,East,L. Brooks,15,29.0,0.05,14.8
+NT-10650,2026-05-04,Steel Water Bottle,Kitchen,East,L. Brooks,4,18.0,0.1,9.2
+NT-10651,2026-05-05,Glass Food Container Set,Kitchen,North,J. Mills,4,32.0,0.05,18.4
+NT-10652,2026-05-05,LED Desk Lamp,Home,South,R. Stone,2,39.0,0,21.5
+NT-10653,2026-05-05,LED Desk Lamp,Home,West,T. Hayes,2,39.0,0,21.5
+NT-10654,2026-05-05,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0,6.1
+NT-10655,2026-05-05,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0,18.4
+NT-10656,2026-05-06,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0.05,12.9
+NT-10657,2026-05-06,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-10658,2026-05-06,Steel Water Bottle,Kitchen,East,J. Mills,24,18.0,0,9.2
+NT-10659,2026-05-06,Bamboo Cutting Board,Kitchen,West,T. Hayes,24,24.0,0.15,12.9
+NT-10660,2026-05-06,Travel Backpack,Travel,East,J. Mills,15,64.0,0,37.5
+NT-10661,2026-05-06,LED Desk Lamp,Home,East,L. Brooks,6,39.0,0,21.5
+NT-10662,2026-05-06,Packing Cube Set,Travel,North,J. Mills,4,29.0,0,14.8
+NT-10663,2026-05-07,Wall Clock,Home,East,J. Mills,2,28.0,0,15.1
+NT-10664,2026-05-07,LED Desk Lamp,Home,North,J. Mills,24,39.0,0,21.5
+NT-10665,2026-05-07,Packing Cube Set,Travel,South,R. Stone,6,29.0,0.05,14.8
+NT-10666,2026-05-07,LED Desk Lamp,Home,West,T. Hayes,2,39.0,0.05,21.5
+NT-10667,2026-05-07,Laptop Stand,Office,North,A. Carter,10,36.0,0.05,19.0
+NT-10668,2026-05-08,Packing Cube Set,Travel,North,J. Mills,4,29.0,0.15,14.8
+NT-10669,2026-05-08,Glass Food Container Set,Kitchen,North,J. Mills,10,32.0,0.05,18.4
+NT-10670,2026-05-08,Glass Food Container Set,Kitchen,North,J. Mills,15,32.0,0.1,18.4
+NT-10671,2026-05-09,Laptop Stand,Office,West,T. Hayes,15,36.0,0.1,19.0
+NT-10672,2026-05-09,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0,6.1
+NT-10673,2026-05-09,Travel Backpack,Travel,South,R. Stone,6,64.0,0.1,37.5
+NT-10674,2026-05-09,Canvas Tote Bag,Travel,East,J. Mills,4,16.0,0.15,7.3
+NT-10675,2026-05-09,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0,9.2
+NT-10676,2026-05-09,LED Desk Lamp,Home,East,L. Brooks,10,39.0,0.05,21.5
+NT-10677,2026-05-10,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0,18.4
+NT-10678,2026-05-10,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-10679,2026-05-10,LED Desk Lamp,Home,West,T. Hayes,15,39.0,0,21.5
+NT-10680,2026-05-11,Laptop Stand,Office,East,J. Mills,24,36.0,0,19.0
+NT-10681,2026-05-11,Travel Backpack,Travel,North,A. Carter,10,64.0,0.05,37.5
+NT-10682,2026-05-11,Canvas Tote Bag,Travel,West,T. Hayes,2,16.0,0,7.3
+NT-10683,2026-05-12,Packing Cube Set,Travel,East,J. Mills,15,29.0,0.05,14.8
+NT-10684,2026-05-12,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0,6.1
+NT-10685,2026-05-12,Cotton Throw Blanket,Home,South,R. Stone,24,45.0,0,26.0
+NT-10686,2026-05-12,Glass Food Container Set,Kitchen,North,J. Mills,4,32.0,0,18.4
+NT-10687,2026-05-12,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0.05,7.3
+NT-10688,2026-05-13,Notebook Pack of 5,Office,North,J. Mills,6,14.0,0,6.1
+NT-10689,2026-05-13,Laptop Stand,Office,West,T. Hayes,10,36.0,0,19.0
+NT-10690,2026-05-13,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0,6.1
+NT-10691,2026-05-13,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0.05,6.1
+NT-10692,2026-05-13,Canvas Tote Bag,Travel,North,J. Mills,10,16.0,0.1,7.3
+NT-10693,2026-05-14,Glass Food Container Set,Kitchen,South,R. Stone,4,32.0,0.05,18.4
+NT-10694,2026-05-14,Travel Backpack,Travel,West,T. Hayes,6,64.0,0,37.5
+NT-10695,2026-05-14,Notebook Pack of 5,Office,West,T. Hayes,2,14.0,0.1,6.1
+NT-10696,2026-05-14,Canvas Tote Bag,Travel,West,T. Hayes,6,16.0,0,7.3
+NT-10697,2026-05-14,Packing Cube Set,Travel,South,R. Stone,15,29.0,0.05,14.8
+NT-10698,2026-05-15,Laptop Stand,Office,North,J. Mills,4,36.0,0.1,19.0
+NT-10699,2026-05-15,Packing Cube Set,Travel,East,J. Mills,4,29.0,0.1,14.8
+NT-10700,2026-05-15,Laptop Stand,Office,West,T. Hayes,4,36.0,0,19.0
+NT-10701,2026-05-15,Bamboo Cutting Board,Kitchen,South,R. Stone,15,24.0,0,12.9
+NT-10702,2026-05-15,Bamboo Cutting Board,Kitchen,East,L. Brooks,10,24.0,0,12.9
+NT-10703,2026-05-15,Laptop Stand,Office,West,T. Hayes,4,36.0,0,19.0
+NT-10704,2026-05-16,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0,9.2
+NT-10705,2026-05-16,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0,6.1
+NT-10706,2026-05-16,Travel Backpack,Travel,East,L. Brooks,10,64.0,0.05,37.5
+NT-10707,2026-05-16,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0.05,12.9
+NT-10708,2026-05-16,Cotton Throw Blanket,Home,East,J. Mills,10,45.0,0.1,26.0
+NT-10709,2026-05-16,LED Desk Lamp,Home,East,L. Brooks,24,39.0,0,21.5
+NT-10710,2026-05-17,LED Desk Lamp,Home,North,J. Mills,10,39.0,0,21.5
+NT-10711,2026-05-17,Desk Organizer,Office,North,J. Mills,10,22.0,0,11.4
+NT-10712,2026-05-17,Glass Food Container Set,Kitchen,North,J. Mills,6,32.0,0.05,18.4
+NT-10713,2026-05-18,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0.05,9.2
+NT-10714,2026-05-18,LED Desk Lamp,Home,West,T. Hayes,2,39.0,0.05,21.5
+NT-10715,2026-05-18,Desk Organizer,Office,North,J. Mills,6,22.0,0.05,11.4
+NT-10716,2026-05-18,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0,7.3
+NT-10717,2026-05-18,Laptop Stand,Office,West,T. Hayes,2,36.0,0,19.0
+NT-10718,2026-05-19,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0.05,6.1
+NT-10719,2026-05-19,Glass Food Container Set,Kitchen,North,J. Mills,24,32.0,0.05,18.4
+NT-10720,2026-05-19,Laptop Stand,Office,North,A. Carter,4,36.0,0,19.0
+NT-10721,2026-05-19,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0.05,18.4
+NT-10722,2026-05-19,Cotton Throw Blanket,Home,North,J. Mills,4,45.0,0,26.0
+NT-10723,2026-05-20,Glass Food Container Set,Kitchen,East,L. Brooks,4,32.0,0.1,18.4
+NT-10724,2026-05-20,Packing Cube Set,Travel,East,J. Mills,6,29.0,0.1,14.8
+NT-10725,2026-05-20,Desk Organizer,Office,East,J. Mills,2,22.0,0,11.4
+NT-10726,2026-05-20,Laptop Stand,Office,North,J. Mills,10,36.0,0.15,19.0
+NT-10727,2026-05-20,LED Desk Lamp,Home,North,J. Mills,6,39.0,0,21.5
+NT-10728,2026-05-20,Desk Organizer,Office,South,R. Stone,10,22.0,0,11.4
+NT-10729,2026-05-21,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0.1,6.1
+NT-10730,2026-05-21,Canvas Tote Bag,Travel,East,J. Mills,2,16.0,0,7.3
+NT-10731,2026-05-22,Desk Organizer,Office,East,J. Mills,4,22.0,0.05,11.4
+NT-10732,2026-05-22,Desk Organizer,Office,West,T. Hayes,6,22.0,0.1,11.4
+NT-10733,2026-05-22,Packing Cube Set,Travel,East,L. Brooks,6,29.0,0,14.8
+NT-10734,2026-05-22,Packing Cube Set,Travel,North,J. Mills,10,29.0,0.05,14.8
+NT-10735,2026-05-22,Travel Backpack,Travel,South,R. Stone,4,64.0,0,37.5
+NT-10736,2026-05-23,LED Desk Lamp,Home,North,J. Mills,6,39.0,0,21.5
+NT-10737,2026-05-23,LED Desk Lamp,Home,East,J. Mills,4,39.0,0.1,21.5
+NT-10738,2026-05-23,Desk Organizer,Office,West,T. Hayes,15,22.0,0.05,11.4
+NT-10739,2026-05-23,Bamboo Cutting Board,Kitchen,North,J. Mills,10,24.0,0,12.9
+NT-10740,2026-05-23,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0.1,12.9
+NT-10741,2026-05-23,Packing Cube Set,Travel,North,A. Carter,15,29.0,0,14.8
+NT-10742,2026-05-24,Notebook Pack of 5,Office,East,J. Mills,2,14.0,0,6.1
+NT-10743,2026-05-24,Canvas Tote Bag,Travel,North,A. Carter,6,16.0,0,7.3
+NT-10744,2026-05-24,Desk Organizer,Office,North,J. Mills,4,22.0,0,11.4
+NT-10745,2026-05-25,Glass Food Container Set,Kitchen,North,J. Mills,4,32.0,0.1,18.4
+NT-10746,2026-05-25,Packing Cube Set,Travel,North,A. Carter,2,29.0,0.15,14.8
+NT-10747,2026-05-25,Laptop Stand,Office,West,T. Hayes,6,36.0,0,19.0
+NT-10748,2026-05-25,Packing Cube Set,Travel,East,J. Mills,6,29.0,0,14.8
+NT-10749,2026-05-26,Desk Organizer,Office,North,J. Mills,6,22.0,0.1,11.4
+NT-10750,2026-05-26,Canvas Tote Bag,Travel,North,A. Carter,15,16.0,0.05,7.3
+NT-10751,2026-05-26,Travel Backpack,Travel,West,T. Hayes,10,64.0,0.05,37.5
+NT-10752,2026-05-26,Travel Backpack,Travel,South,R. Stone,6,64.0,0,37.5
+NT-10753,2026-05-27,LED Desk Lamp,Home,East,J. Mills,4,39.0,0.05,21.5
+NT-10754,2026-05-27,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0,9.2
+NT-10755,2026-05-27,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0,6.1
+NT-10756,2026-05-27,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-10757,2026-05-28,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-10758,2026-05-28,Laptop Stand,Office,South,R. Stone,2,36.0,0,19.0
+NT-10759,2026-05-28,Cotton Throw Blanket,Home,North,A. Carter,4,45.0,0,26.0
+NT-10760,2026-05-28,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0,21.5
+NT-10761,2026-05-28,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-10762,2026-05-28,Laptop Stand,Office,West,T. Hayes,10,36.0,0,19.0
+NT-10763,2026-05-29,Glass Food Container Set,Kitchen,South,R. Stone,4,32.0,0,18.4
+NT-10764,2026-05-29,Laptop Stand,Office,South,R. Stone,4,36.0,0,19.0
+NT-10765,2026-05-29,Glass Food Container Set,Kitchen,North,A. Carter,6,32.0,0.1,18.4
+NT-10766,2026-05-29,Steel Water Bottle,Kitchen,North,J. Mills,15,18.0,0,9.2
+NT-10767,2026-05-29,Cotton Throw Blanket,Home,South,R. Stone,4,45.0,0,26.0
+NT-10768,2026-05-30,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-10769,2026-05-30,Laptop Stand,Office,West,T. Hayes,4,36.0,0.05,19.0
+NT-10770,2026-05-30,Wall Clock,Home,South,R. Stone,10,28.0,0,15.1
+NT-10771,2026-05-30,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0.1,6.1
+NT-10772,2026-05-31,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0,9.2
+NT-10773,2026-05-31,Canvas Tote Bag,Travel,West,T. Hayes,10,16.0,0.1,7.3
+NT-10774,2026-06-01,Glass Food Container Set,Kitchen,North,J. Mills,6,32.0,0,18.4
+NT-10775,2026-06-01,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0,9.2
+NT-10776,2026-06-01,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0.05,9.2
+NT-10777,2026-06-01,Wall Clock,Home,South,R. Stone,24,28.0,0,15.1
+NT-10778,2026-06-02,Canvas Tote Bag,Travel,East,J. Mills,4,16.0,0,7.3
+NT-10779,2026-06-02,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0.15,18.4
+NT-10780,2026-06-02,Glass Food Container Set,Kitchen,West,T. Hayes,2,32.0,0,18.4
+NT-10781,2026-06-02,Desk Organizer,Office,North,A. Carter,4,22.0,0,11.4
+NT-10782,2026-06-02,Wall Clock,Home,North,A. Carter,2,28.0,0,15.1
+NT-10783,2026-06-03,Travel Backpack,Travel,North,A. Carter,15,64.0,0,37.5
+NT-10784,2026-06-03,Cotton Throw Blanket,Home,East,L. Brooks,6,45.0,0,26.0
+NT-10785,2026-06-03,Wall Clock,Home,North,A. Carter,24,28.0,0,15.1
+NT-10786,2026-06-03,Wall Clock,Home,North,J. Mills,10,28.0,0.05,15.1
+NT-10787,2026-06-04,Glass Food Container Set,Kitchen,East,L. Brooks,6,32.0,0.1,18.4
+NT-10788,2026-06-04,LED Desk Lamp,Home,North,A. Carter,6,39.0,0,21.5
+NT-10789,2026-06-04,Wall Clock,Home,South,R. Stone,6,28.0,0,15.1
+NT-10790,2026-06-04,Canvas Tote Bag,Travel,East,L. Brooks,6,16.0,0,7.3
+NT-10791,2026-06-05,Steel Water Bottle,Kitchen,South,R. Stone,15,18.0,0.1,9.2
+NT-10792,2026-06-05,Canvas Tote Bag,Travel,North,A. Carter,10,16.0,0,7.3
+NT-10793,2026-06-05,Steel Water Bottle,Kitchen,West,T. Hayes,4,18.0,0.05,9.2
+NT-10794,2026-06-06,LED Desk Lamp,Home,South,R. Stone,4,39.0,0.05,21.5
+NT-10795,2026-06-06,Travel Backpack,Travel,West,T. Hayes,2,64.0,0,37.5
+NT-10796,2026-06-06,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-10797,2026-06-06,Bamboo Cutting Board,Kitchen,South,R. Stone,2,24.0,0,12.9
+NT-10798,2026-06-06,Cotton Throw Blanket,Home,North,J. Mills,6,45.0,0.05,26.0
+NT-10799,2026-06-06,Bamboo Cutting Board,Kitchen,North,J. Mills,10,24.0,0,12.9
+NT-10800,2026-06-07,Glass Food Container Set,Kitchen,East,J. Mills,15,32.0,0,18.4
+NT-10801,2026-06-07,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-10802,2026-06-08,Bamboo Cutting Board,Kitchen,North,J. Mills,10,24.0,0,12.9
+NT-10803,2026-06-08,Desk Organizer,Office,West,T. Hayes,10,22.0,0.15,11.4
+NT-10804,2026-06-08,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0,6.1
+NT-10805,2026-06-08,Bamboo Cutting Board,Kitchen,East,J. Mills,2,24.0,0.05,12.9
+NT-10806,2026-06-08,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0,21.5
+NT-10807,2026-06-08,Notebook Pack of 5,Office,West,T. Hayes,24,14.0,0,6.1
+NT-10808,2026-06-09,Laptop Stand,Office,West,T. Hayes,6,36.0,0,19.0
+NT-10809,2026-06-09,Laptop Stand,Office,East,L. Brooks,6,36.0,0,19.0
+NT-10810,2026-06-09,Steel Water Bottle,Kitchen,South,R. Stone,24,18.0,0,9.2
+NT-10811,2026-06-09,Laptop Stand,Office,South,R. Stone,6,36.0,0.05,19.0
+NT-10812,2026-06-10,LED Desk Lamp,Home,East,J. Mills,4,39.0,0.05,21.5
+NT-10813,2026-06-10,LED Desk Lamp,Home,West,T. Hayes,6,39.0,0.15,21.5
+NT-10814,2026-06-10,Travel Backpack,Travel,North,A. Carter,4,64.0,0.1,37.5
+NT-10815,2026-06-10,Bamboo Cutting Board,Kitchen,North,J. Mills,6,24.0,0.05,12.9
+NT-10816,2026-06-10,Laptop Stand,Office,South,R. Stone,24,36.0,0,19.0
+NT-10817,2026-06-11,Notebook Pack of 5,Office,North,A. Carter,15,14.0,0,6.1
+NT-10818,2026-06-11,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0,18.4
+NT-10819,2026-06-11,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0.1,6.1
+NT-10820,2026-06-11,Glass Food Container Set,Kitchen,West,T. Hayes,4,32.0,0,18.4
+NT-10821,2026-06-11,Desk Organizer,Office,South,R. Stone,6,22.0,0,11.4
+NT-10822,2026-06-12,Glass Food Container Set,Kitchen,East,J. Mills,2,32.0,0.05,18.4
+NT-10823,2026-06-12,Cotton Throw Blanket,Home,North,J. Mills,10,45.0,0.05,26.0
+NT-10824,2026-06-12,Desk Organizer,Office,East,J. Mills,10,22.0,0,11.4
+NT-10825,2026-06-13,Notebook Pack of 5,Office,East,L. Brooks,4,14.0,0.1,6.1
+NT-10826,2026-06-13,Cotton Throw Blanket,Home,South,R. Stone,4,45.0,0.05,26.0
+NT-10827,2026-06-13,Steel Water Bottle,Kitchen,South,R. Stone,4,18.0,0.1,9.2
+NT-10828,2026-06-13,LED Desk Lamp,Home,East,J. Mills,10,39.0,0,21.5
+NT-10829,2026-06-13,Travel Backpack,Travel,North,A. Carter,2,64.0,0,37.5
+NT-10830,2026-06-14,Canvas Tote Bag,Travel,East,L. Brooks,15,16.0,0.1,7.3
+NT-10831,2026-06-14,Glass Food Container Set,Kitchen,East,J. Mills,10,32.0,0,18.4
+NT-10832,2026-06-15,Desk Organizer,Office,South,R. Stone,2,22.0,0,11.4
+NT-10833,2026-06-15,Cotton Throw Blanket,Home,North,A. Carter,15,45.0,0.1,26.0
+NT-10834,2026-06-15,Laptop Stand,Office,West,T. Hayes,4,36.0,0,19.0
+NT-10835,2026-06-16,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0,6.1
+NT-10836,2026-06-16,Notebook Pack of 5,Office,East,J. Mills,15,14.0,0,6.1
+NT-10837,2026-06-16,Notebook Pack of 5,Office,East,L. Brooks,15,14.0,0.05,6.1
+NT-10838,2026-06-16,LED Desk Lamp,Home,South,R. Stone,15,39.0,0,21.5
+NT-10839,2026-06-16,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0,9.2
+NT-10840,2026-06-16,Desk Organizer,Office,North,A. Carter,4,22.0,0.05,11.4
+NT-10841,2026-06-17,Packing Cube Set,Travel,East,J. Mills,10,29.0,0.1,14.8
+NT-10842,2026-06-17,Laptop Stand,Office,East,J. Mills,4,36.0,0,19.0
+NT-10843,2026-06-17,Bamboo Cutting Board,Kitchen,East,J. Mills,4,24.0,0,12.9
+NT-10844,2026-06-18,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-10845,2026-06-18,Packing Cube Set,Travel,North,J. Mills,4,29.0,0,14.8
+NT-10846,2026-06-18,Desk Organizer,Office,North,J. Mills,2,22.0,0,11.4
+NT-10847,2026-06-18,Notebook Pack of 5,Office,North,A. Carter,2,14.0,0.05,6.1
+NT-10848,2026-06-18,Laptop Stand,Office,East,J. Mills,2,36.0,0.05,19.0
+NT-10849,2026-06-19,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0.05,9.2
+NT-10850,2026-06-19,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0,6.1
+NT-10851,2026-06-19,Bamboo Cutting Board,Kitchen,East,L. Brooks,4,24.0,0,12.9
+NT-10852,2026-06-19,Steel Water Bottle,Kitchen,East,J. Mills,15,18.0,0,9.2
+NT-10853,2026-06-20,Desk Organizer,Office,East,L. Brooks,15,22.0,0,11.4
+NT-10854,2026-06-20,Bamboo Cutting Board,Kitchen,East,J. Mills,6,24.0,0,12.9
+NT-10855,2026-06-20,Packing Cube Set,Travel,North,J. Mills,4,29.0,0,14.8
+NT-10856,2026-06-21,LED Desk Lamp,Home,North,A. Carter,10,39.0,0,21.5
+NT-10857,2026-06-22,LED Desk Lamp,Home,West,T. Hayes,6,39.0,0.05,21.5
+NT-10858,2026-06-22,Bamboo Cutting Board,Kitchen,South,R. Stone,4,24.0,0,12.9
+NT-10859,2026-06-22,Laptop Stand,Office,South,R. Stone,4,36.0,0,19.0
+NT-10860,2026-06-22,Notebook Pack of 5,Office,East,J. Mills,2,14.0,0,6.1
+NT-10861,2026-06-23,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0,12.9
+NT-10862,2026-06-23,Notebook Pack of 5,Office,East,L. Brooks,4,14.0,0,6.1
+NT-10863,2026-06-23,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0,7.3
+NT-10864,2026-06-23,Canvas Tote Bag,Travel,South,R. Stone,2,16.0,0,7.3
+NT-10865,2026-06-23,Travel Backpack,Travel,North,J. Mills,6,64.0,0,37.5
+NT-10866,2026-06-23,Cotton Throw Blanket,Home,North,J. Mills,2,45.0,0,26.0
+NT-10867,2026-06-24,Canvas Tote Bag,Travel,South,R. Stone,4,16.0,0,7.3
+NT-10868,2026-06-24,Cotton Throw Blanket,Home,North,J. Mills,10,45.0,0.05,26.0
+NT-10869,2026-06-24,Glass Food Container Set,Kitchen,South,R. Stone,4,32.0,0,18.4
+NT-10870,2026-06-25,Cotton Throw Blanket,Home,South,R. Stone,10,45.0,0,26.0
+NT-10871,2026-06-25,Glass Food Container Set,Kitchen,South,R. Stone,2,32.0,0,18.4
+NT-10872,2026-06-25,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0,7.3
+NT-10873,2026-06-25,Bamboo Cutting Board,Kitchen,East,J. Mills,24,24.0,0,12.9
+NT-10874,2026-06-25,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0,6.1
+NT-10875,2026-06-26,Wall Clock,Home,West,T. Hayes,4,28.0,0.05,15.1
+NT-10876,2026-06-26,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0,9.2
+NT-10877,2026-06-26,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0,6.1
+NT-10878,2026-06-26,LED Desk Lamp,Home,North,A. Carter,24,39.0,0.1,21.5
+NT-10879,2026-06-27,LED Desk Lamp,Home,South,R. Stone,6,39.0,0.05,21.5
+NT-10880,2026-06-27,Glass Food Container Set,Kitchen,North,A. Carter,15,32.0,0,18.4
+NT-10881,2026-06-27,Desk Organizer,Office,West,T. Hayes,6,22.0,0,11.4
+NT-10882,2026-06-27,Travel Backpack,Travel,West,T. Hayes,4,64.0,0,37.5
+NT-10883,2026-06-28,Desk Organizer,Office,North,J. Mills,10,22.0,0.15,11.4
+NT-10884,2026-06-28,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0,6.1
+NT-10885,2026-06-28,Packing Cube Set,Travel,South,R. Stone,4,29.0,0,14.8
+NT-10886,2026-06-28,Packing Cube Set,Travel,South,R. Stone,15,29.0,0,14.8
+NT-10887,2026-06-29,Bamboo Cutting Board,Kitchen,East,L. Brooks,15,24.0,0.05,12.9
+NT-10888,2026-06-29,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0,7.3
+NT-10889,2026-06-29,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0,7.3
+NT-10890,2026-06-29,Cotton Throw Blanket,Home,West,T. Hayes,10,45.0,0,26.0
+NT-10891,2026-06-29,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0.05,6.1
+NT-10892,2026-06-29,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0.05,9.2
+NT-10893,2026-06-30,Laptop Stand,Office,West,T. Hayes,2,36.0,0.1,19.0
+NT-10894,2026-06-30,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0,9.2
+NT-10895,2026-06-30,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0.05,7.3
+NT-10896,2026-06-30,Desk Organizer,Office,North,A. Carter,10,22.0,0,11.4
+NT-10897,2026-06-30,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0.05,18.4
+NT-10898,2026-06-30,Travel Backpack,Travel,South,R. Stone,4,64.0,0,37.5
+NT-10899,2026-07-01,Travel Backpack,Travel,East,J. Mills,24,64.0,0,37.5
+NT-10900,2026-07-01,Laptop Stand,Office,West,T. Hayes,2,36.0,0,19.0
+NT-10901,2026-07-01,Laptop Stand,Office,East,L. Brooks,6,36.0,0.15,19.0
+NT-10902,2026-07-01,Steel Water Bottle,Kitchen,South,R. Stone,10,18.0,0,9.2
+NT-10903,2026-07-01,Laptop Stand,Office,West,T. Hayes,4,36.0,0,19.0
+NT-10904,2026-07-01,Canvas Tote Bag,Travel,South,R. Stone,15,16.0,0,7.3
+NT-10905,2026-07-02,Glass Food Container Set,Kitchen,West,T. Hayes,4,32.0,0.05,18.4
+NT-10906,2026-07-02,Travel Backpack,Travel,West,T. Hayes,6,64.0,0,37.5
+NT-10907,2026-07-02,LED Desk Lamp,Home,North,J. Mills,2,39.0,0,21.5
+NT-10908,2026-07-02,Cotton Throw Blanket,Home,North,J. Mills,6,45.0,0,26.0
+NT-10909,2026-07-03,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0,12.9
+NT-10910,2026-07-03,Travel Backpack,Travel,West,T. Hayes,6,64.0,0.15,37.5
+NT-10911,2026-07-03,Canvas Tote Bag,Travel,West,T. Hayes,4,16.0,0.05,7.3
+NT-10912,2026-07-03,Laptop Stand,Office,East,L. Brooks,6,36.0,0.1,19.0
+NT-10913,2026-07-03,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0.15,6.1
+NT-10914,2026-07-04,Desk Organizer,Office,South,R. Stone,4,22.0,0.05,11.4
+NT-10915,2026-07-04,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0.05,9.2
+NT-10916,2026-07-04,Packing Cube Set,Travel,East,L. Brooks,15,29.0,0.05,14.8
+NT-10917,2026-07-04,Glass Food Container Set,Kitchen,North,J. Mills,6,32.0,0,18.4
+NT-10918,2026-07-05,Laptop Stand,Office,East,L. Brooks,2,36.0,0.05,19.0
+NT-10919,2026-07-05,Packing Cube Set,Travel,North,A. Carter,4,29.0,0,14.8
+NT-10920,2026-07-05,Travel Backpack,Travel,South,R. Stone,6,64.0,0.15,37.5
+NT-10921,2026-07-05,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0,9.2
+NT-10922,2026-07-05,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0,6.1
+NT-10923,2026-07-06,LED Desk Lamp,Home,East,J. Mills,6,39.0,0.05,21.5
+NT-10924,2026-07-06,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0.05,9.2
+NT-10925,2026-07-06,Bamboo Cutting Board,Kitchen,West,T. Hayes,10,24.0,0.05,12.9
+NT-10926,2026-07-06,Bamboo Cutting Board,Kitchen,South,R. Stone,2,24.0,0.05,12.9
+NT-10927,2026-07-06,Steel Water Bottle,Kitchen,West,T. Hayes,4,18.0,0,9.2
+NT-10928,2026-07-07,Laptop Stand,Office,East,L. Brooks,6,36.0,0,19.0
+NT-10929,2026-07-07,Travel Backpack,Travel,North,J. Mills,15,64.0,0.1,37.5
+NT-10930,2026-07-07,Steel Water Bottle,Kitchen,West,T. Hayes,15,18.0,0,9.2
+NT-10931,2026-07-08,Travel Backpack,Travel,North,A. Carter,2,64.0,0.05,37.5
+NT-10932,2026-07-08,Glass Food Container Set,Kitchen,West,T. Hayes,2,32.0,0.05,18.4
+NT-10933,2026-07-08,Glass Food Container Set,Kitchen,West,T. Hayes,15,32.0,0.1,18.4
+NT-10934,2026-07-09,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0.1,12.9
+NT-10935,2026-07-09,Wall Clock,Home,West,T. Hayes,6,28.0,0,15.1
+NT-10936,2026-07-09,Packing Cube Set,Travel,South,R. Stone,6,29.0,0.05,14.8
+NT-10937,2026-07-09,Laptop Stand,Office,East,L. Brooks,4,36.0,0,19.0
+NT-10938,2026-07-09,Bamboo Cutting Board,Kitchen,North,J. Mills,4,24.0,0.1,12.9
+NT-10939,2026-07-10,Canvas Tote Bag,Travel,South,R. Stone,4,16.0,0,7.3
+NT-10940,2026-07-10,Cotton Throw Blanket,Home,North,J. Mills,6,45.0,0.1,26.0
+NT-10941,2026-07-10,Canvas Tote Bag,Travel,North,A. Carter,10,16.0,0,7.3
+NT-10942,2026-07-10,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0,12.9
+NT-10943,2026-07-10,Desk Organizer,Office,North,A. Carter,10,22.0,0,11.4
+NT-10944,2026-07-10,Packing Cube Set,Travel,North,A. Carter,2,29.0,0,14.8
+NT-10945,2026-07-11,Steel Water Bottle,Kitchen,West,T. Hayes,4,18.0,0,9.2
+NT-10946,2026-07-11,Travel Backpack,Travel,West,T. Hayes,10,64.0,0,37.5
+NT-10947,2026-07-11,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0,6.1
+NT-10948,2026-07-11,Cotton Throw Blanket,Home,North,A. Carter,10,45.0,0.1,26.0
+NT-10949,2026-07-12,Laptop Stand,Office,North,A. Carter,24,36.0,0.05,19.0
+NT-10950,2026-07-12,Packing Cube Set,Travel,East,L. Brooks,4,29.0,0,14.8
+NT-10951,2026-07-12,Cotton Throw Blanket,Home,South,R. Stone,6,45.0,0,26.0
+NT-10952,2026-07-13,Wall Clock,Home,West,T. Hayes,10,28.0,0,15.1
+NT-10953,2026-07-13,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0,6.1
+NT-10954,2026-07-13,Travel Backpack,Travel,South,R. Stone,4,64.0,0.1,37.5
+NT-10955,2026-07-13,Canvas Tote Bag,Travel,North,A. Carter,6,16.0,0,7.3
+NT-10956,2026-07-14,LED Desk Lamp,Home,South,R. Stone,15,39.0,0.15,21.5
+NT-10957,2026-07-14,Packing Cube Set,Travel,East,L. Brooks,10,29.0,0,14.8
+NT-10958,2026-07-14,Canvas Tote Bag,Travel,North,J. Mills,6,16.0,0,7.3
+NT-10959,2026-07-14,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0,6.1
+NT-10960,2026-07-15,Laptop Stand,Office,East,J. Mills,15,36.0,0.1,19.0
+NT-10961,2026-07-15,LED Desk Lamp,Home,North,J. Mills,10,39.0,0,21.5
+NT-10962,2026-07-15,Packing Cube Set,Travel,East,L. Brooks,2,29.0,0.05,14.8
+NT-10963,2026-07-15,Laptop Stand,Office,North,J. Mills,6,36.0,0,19.0
+NT-10964,2026-07-15,Cotton Throw Blanket,Home,North,A. Carter,15,45.0,0.05,26.0
+NT-10965,2026-07-16,Canvas Tote Bag,Travel,West,T. Hayes,4,16.0,0,7.3
+NT-10966,2026-07-16,Cotton Throw Blanket,Home,North,A. Carter,10,45.0,0,26.0
+NT-10967,2026-07-16,Cotton Throw Blanket,Home,South,R. Stone,2,45.0,0,26.0
+NT-10968,2026-07-16,Cotton Throw Blanket,Home,North,A. Carter,2,45.0,0,26.0
+NT-10969,2026-07-17,Wall Clock,Home,North,J. Mills,2,28.0,0,15.1
+NT-10970,2026-07-17,Canvas Tote Bag,Travel,East,L. Brooks,4,16.0,0,7.3
+NT-10971,2026-07-17,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0,9.2
+NT-10972,2026-07-17,Steel Water Bottle,Kitchen,South,R. Stone,15,18.0,0,9.2
+NT-10973,2026-07-18,Wall Clock,Home,East,L. Brooks,6,28.0,0.05,15.1
+NT-10974,2026-07-18,Travel Backpack,Travel,West,T. Hayes,24,64.0,0.1,37.5
+NT-10975,2026-07-18,Glass Food Container Set,Kitchen,South,R. Stone,2,32.0,0.1,18.4
+NT-10976,2026-07-18,Desk Organizer,Office,North,A. Carter,4,22.0,0.05,11.4
+NT-10977,2026-07-18,Travel Backpack,Travel,East,J. Mills,4,64.0,0,37.5
+NT-10978,2026-07-20,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0,9.2
+NT-10979,2026-07-20,Glass Food Container Set,Kitchen,East,L. Brooks,4,32.0,0,18.4
+NT-10980,2026-07-20,Travel Backpack,Travel,West,T. Hayes,10,64.0,0,37.5
+NT-10981,2026-07-20,Wall Clock,Home,East,J. Mills,10,28.0,0.05,15.1
+NT-10982,2026-07-20,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0,6.1
+NT-10983,2026-07-20,Laptop Stand,Office,West,T. Hayes,15,36.0,0,19.0
+NT-10984,2026-07-20,Steel Water Bottle,Kitchen,North,J. Mills,10,18.0,0.05,9.2
+NT-10985,2026-07-21,Desk Organizer,Office,South,R. Stone,10,22.0,0,11.4
+NT-10986,2026-07-21,LED Desk Lamp,Home,South,R. Stone,24,39.0,0.15,21.5
+NT-10987,2026-07-21,Desk Organizer,Office,West,T. Hayes,4,22.0,0,11.4
+NT-10988,2026-07-21,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0,6.1
+NT-10989,2026-07-21,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0,9.2
+NT-10990,2026-07-22,LED Desk Lamp,Home,East,J. Mills,15,39.0,0,21.5
+NT-10991,2026-07-22,Canvas Tote Bag,Travel,North,J. Mills,24,16.0,0.15,7.3
+NT-10992,2026-07-22,Canvas Tote Bag,Travel,West,T. Hayes,10,16.0,0,7.3
+NT-10993,2026-07-23,Glass Food Container Set,Kitchen,West,T. Hayes,2,32.0,0,18.4
+NT-10994,2026-07-23,Canvas Tote Bag,Travel,North,J. Mills,2,16.0,0,7.3
+NT-10995,2026-07-23,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-10996,2026-07-23,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0.1,9.2
+NT-10997,2026-07-24,Packing Cube Set,Travel,East,J. Mills,15,29.0,0,14.8
+NT-10998,2026-07-24,LED Desk Lamp,Home,East,J. Mills,15,39.0,0.1,21.5
+NT-10999,2026-07-24,Canvas Tote Bag,Travel,East,L. Brooks,4,16.0,0,7.3
+NT-11000,2026-07-24,Laptop Stand,Office,North,J. Mills,15,36.0,0,19.0
+NT-11001,2026-07-24,Canvas Tote Bag,Travel,West,T. Hayes,6,16.0,0,7.3
+NT-11002,2026-07-25,Laptop Stand,Office,North,J. Mills,10,36.0,0,19.0
+NT-11003,2026-07-25,Desk Organizer,Office,North,J. Mills,2,22.0,0.15,11.4
+NT-11004,2026-07-25,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0,12.9
+NT-11005,2026-07-26,Wall Clock,Home,North,A. Carter,10,28.0,0,15.1
+NT-11006,2026-07-26,Canvas Tote Bag,Travel,North,J. Mills,24,16.0,0.15,7.3
+NT-11007,2026-07-27,Cotton Throw Blanket,Home,West,T. Hayes,4,45.0,0,26.0
+NT-11008,2026-07-27,Laptop Stand,Office,East,J. Mills,4,36.0,0.05,19.0
+NT-11009,2026-07-27,Packing Cube Set,Travel,North,J. Mills,4,29.0,0,14.8
+NT-11010,2026-07-27,LED Desk Lamp,Home,East,J. Mills,6,39.0,0,21.5
+NT-11011,2026-07-27,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0.05,6.1
+NT-11012,2026-07-27,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-11013,2026-07-28,LED Desk Lamp,Home,South,R. Stone,4,39.0,0,21.5
+NT-11014,2026-07-28,Packing Cube Set,Travel,West,T. Hayes,6,29.0,0,14.8
+NT-11015,2026-07-28,Steel Water Bottle,Kitchen,North,A. Carter,2,18.0,0,9.2
+NT-11016,2026-07-28,LED Desk Lamp,Home,East,L. Brooks,6,39.0,0.05,21.5
+NT-11017,2026-07-28,Canvas Tote Bag,Travel,East,J. Mills,15,16.0,0.1,7.3
+NT-11018,2026-07-28,Packing Cube Set,Travel,East,J. Mills,4,29.0,0,14.8
+NT-11019,2026-07-29,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0.05,7.3
+NT-11020,2026-07-29,Wall Clock,Home,South,R. Stone,6,28.0,0,15.1
+NT-11021,2026-07-29,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0,6.1
+NT-11022,2026-07-29,LED Desk Lamp,Home,East,J. Mills,10,39.0,0,21.5
+NT-11023,2026-07-30,Packing Cube Set,Travel,North,J. Mills,4,29.0,0,14.8
+NT-11024,2026-07-30,Notebook Pack of 5,Office,West,T. Hayes,15,14.0,0,6.1
+NT-11025,2026-07-30,Travel Backpack,Travel,South,R. Stone,6,64.0,0,37.5
+NT-11026,2026-07-30,Wall Clock,Home,East,L. Brooks,4,28.0,0.05,15.1
+NT-11027,2026-07-31,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0,9.2
+NT-11028,2026-07-31,Laptop Stand,Office,East,J. Mills,6,36.0,0,19.0
+NT-11029,2026-07-31,Canvas Tote Bag,Travel,South,R. Stone,15,16.0,0.05,7.3
+NT-11030,2026-07-31,Laptop Stand,Office,West,T. Hayes,10,36.0,0,19.0
+NT-11031,2026-07-31,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-11032,2026-07-31,Packing Cube Set,Travel,South,R. Stone,4,29.0,0,14.8
+NT-11033,2026-08-01,Packing Cube Set,Travel,North,J. Mills,6,29.0,0,14.8
+NT-11034,2026-08-01,Canvas Tote Bag,Travel,North,A. Carter,10,16.0,0,7.3
+NT-11035,2026-08-01,Glass Food Container Set,Kitchen,East,L. Brooks,4,32.0,0,18.4
+NT-11036,2026-08-02,Steel Water Bottle,Kitchen,South,R. Stone,15,18.0,0.05,9.2
+NT-11037,2026-08-02,Travel Backpack,Travel,East,L. Brooks,4,64.0,0,37.5
+NT-11038,2026-08-03,Laptop Stand,Office,South,R. Stone,15,36.0,0.1,19.0
+NT-11039,2026-08-03,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0.1,6.1
+NT-11040,2026-08-03,Travel Backpack,Travel,South,R. Stone,2,64.0,0,37.5
+NT-11041,2026-08-03,Laptop Stand,Office,North,J. Mills,2,36.0,0,19.0
+NT-11042,2026-08-03,Glass Food Container Set,Kitchen,North,J. Mills,15,32.0,0,18.4
+NT-11043,2026-08-04,Packing Cube Set,Travel,South,R. Stone,6,29.0,0,14.8
+NT-11044,2026-08-04,Laptop Stand,Office,West,T. Hayes,24,36.0,0,19.0
+NT-11045,2026-08-04,Laptop Stand,Office,West,T. Hayes,6,36.0,0,19.0
+NT-11046,2026-08-04,Canvas Tote Bag,Travel,East,J. Mills,2,16.0,0,7.3
+NT-11047,2026-08-04,Laptop Stand,Office,North,J. Mills,6,36.0,0,19.0
+NT-11048,2026-08-04,Canvas Tote Bag,Travel,East,J. Mills,2,16.0,0,7.3
+NT-11049,2026-08-05,Glass Food Container Set,Kitchen,East,J. Mills,6,32.0,0.1,18.4
+NT-11050,2026-08-05,LED Desk Lamp,Home,East,L. Brooks,6,39.0,0,21.5
+NT-11051,2026-08-05,Packing Cube Set,Travel,East,J. Mills,10,29.0,0.1,14.8
+NT-11052,2026-08-05,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0,6.1
+NT-11053,2026-08-06,Laptop Stand,Office,East,J. Mills,4,36.0,0,19.0
+NT-11054,2026-08-06,Laptop Stand,Office,North,J. Mills,10,36.0,0.1,19.0
+NT-11055,2026-08-06,Desk Organizer,Office,West,T. Hayes,10,22.0,0.1,11.4
+NT-11056,2026-08-06,LED Desk Lamp,Home,South,R. Stone,2,39.0,0,21.5
+NT-11057,2026-08-07,Canvas Tote Bag,Travel,South,R. Stone,2,16.0,0,7.3
+NT-11058,2026-08-07,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0.05,9.2
+NT-11059,2026-08-07,Notebook Pack of 5,Office,East,L. Brooks,4,14.0,0.1,6.1
+NT-11060,2026-08-07,Desk Organizer,Office,South,R. Stone,10,22.0,0.05,11.4
+NT-11061,2026-08-08,Glass Food Container Set,Kitchen,South,R. Stone,10,32.0,0.05,18.4
+NT-11062,2026-08-08,Canvas Tote Bag,Travel,North,J. Mills,6,16.0,0,7.3
+NT-11063,2026-08-08,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0.05,9.2
+NT-11064,2026-08-08,Laptop Stand,Office,South,R. Stone,4,36.0,0.15,19.0
+NT-11065,2026-08-09,Notebook Pack of 5,Office,West,T. Hayes,4,14.0,0.1,6.1
+NT-11066,2026-08-09,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0,7.3
+NT-11067,2026-08-09,Travel Backpack,Travel,East,J. Mills,6,64.0,0,37.5
+NT-11068,2026-08-10,Canvas Tote Bag,Travel,East,L. Brooks,2,16.0,0,7.3
+NT-11069,2026-08-10,Canvas Tote Bag,Travel,North,A. Carter,6,16.0,0.1,7.3
+NT-11070,2026-08-10,Laptop Stand,Office,North,A. Carter,4,36.0,0,19.0
+NT-11071,2026-08-10,Packing Cube Set,Travel,East,L. Brooks,4,29.0,0.05,14.8
+NT-11072,2026-08-10,Cotton Throw Blanket,Home,South,R. Stone,15,45.0,0.05,26.0
+NT-11073,2026-08-11,Travel Backpack,Travel,West,T. Hayes,6,64.0,0,37.5
+NT-11074,2026-08-11,Glass Food Container Set,Kitchen,South,R. Stone,24,32.0,0,18.4
+NT-11075,2026-08-11,Laptop Stand,Office,North,A. Carter,2,36.0,0,19.0
+NT-11076,2026-08-11,Bamboo Cutting Board,Kitchen,East,J. Mills,4,24.0,0,12.9
+NT-11077,2026-08-11,Cotton Throw Blanket,Home,North,J. Mills,4,45.0,0,26.0
+NT-11078,2026-08-12,Desk Organizer,Office,West,T. Hayes,15,22.0,0,11.4
+NT-11079,2026-08-12,Glass Food Container Set,Kitchen,South,R. Stone,15,32.0,0.05,18.4
+NT-11080,2026-08-12,Laptop Stand,Office,West,T. Hayes,2,36.0,0,19.0
+NT-11081,2026-08-13,Packing Cube Set,Travel,East,L. Brooks,2,29.0,0.05,14.8
+NT-11082,2026-08-13,Canvas Tote Bag,Travel,North,J. Mills,10,16.0,0,7.3
+NT-11083,2026-08-13,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0,9.2
+NT-11084,2026-08-13,Bamboo Cutting Board,Kitchen,South,R. Stone,6,24.0,0.05,12.9
+NT-11085,2026-08-13,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0.1,9.2
+NT-11086,2026-08-13,Desk Organizer,Office,West,T. Hayes,10,22.0,0,11.4
+NT-11087,2026-08-14,Wall Clock,Home,North,A. Carter,15,28.0,0,15.1
+NT-11088,2026-08-14,Laptop Stand,Office,North,J. Mills,15,36.0,0.15,19.0
+NT-11089,2026-08-14,Desk Organizer,Office,North,A. Carter,4,22.0,0.1,11.4
+NT-11090,2026-08-14,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0.05,6.1
+NT-11091,2026-08-14,Cotton Throw Blanket,Home,East,L. Brooks,15,45.0,0.1,26.0
+NT-11092,2026-08-14,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-11093,2026-08-15,LED Desk Lamp,Home,North,J. Mills,4,39.0,0.1,21.5
+NT-11094,2026-08-15,Packing Cube Set,Travel,North,J. Mills,6,29.0,0,14.8
+NT-11095,2026-08-15,Laptop Stand,Office,East,J. Mills,6,36.0,0,19.0
+NT-11096,2026-08-15,Packing Cube Set,Travel,North,A. Carter,10,29.0,0,14.8
+NT-11097,2026-08-15,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0.05,9.2
+NT-11098,2026-08-15,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0.1,9.2
+NT-11099,2026-08-16,Cotton Throw Blanket,Home,West,T. Hayes,2,45.0,0.05,26.0
+NT-11100,2026-08-16,Canvas Tote Bag,Travel,North,A. Carter,2,16.0,0.05,7.3
+NT-11101,2026-08-17,Desk Organizer,Office,South,R. Stone,2,22.0,0,11.4
+NT-11102,2026-08-17,Travel Backpack,Travel,South,R. Stone,24,64.0,0,37.5
+NT-11103,2026-08-17,Glass Food Container Set,Kitchen,North,J. Mills,10,32.0,0.15,18.4
+NT-11104,2026-08-17,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0.05,6.1
+NT-11105,2026-08-17,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0,6.1
+NT-11106,2026-08-18,Cotton Throw Blanket,Home,North,A. Carter,15,45.0,0,26.0
+NT-11107,2026-08-18,LED Desk Lamp,Home,West,T. Hayes,6,39.0,0.05,21.5
+NT-11108,2026-08-18,Packing Cube Set,Travel,West,T. Hayes,4,29.0,0,14.8
+NT-11109,2026-08-18,LED Desk Lamp,Home,East,J. Mills,10,39.0,0,21.5
+NT-11110,2026-08-18,Cotton Throw Blanket,Home,North,A. Carter,4,45.0,0.1,26.0
+NT-11111,2026-08-18,Laptop Stand,Office,East,J. Mills,15,36.0,0,19.0
+NT-11112,2026-08-19,Steel Water Bottle,Kitchen,South,R. Stone,2,18.0,0,9.2
+NT-11113,2026-08-19,Bamboo Cutting Board,Kitchen,West,T. Hayes,6,24.0,0,12.9
+NT-11114,2026-08-19,Wall Clock,Home,South,R. Stone,4,28.0,0.05,15.1
+NT-11115,2026-08-19,Travel Backpack,Travel,South,R. Stone,6,64.0,0,37.5
+NT-11116,2026-08-20,Desk Organizer,Office,West,T. Hayes,6,22.0,0,11.4
+NT-11117,2026-08-20,Notebook Pack of 5,Office,North,A. Carter,24,14.0,0.05,6.1
+NT-11118,2026-08-20,Cotton Throw Blanket,Home,North,A. Carter,6,45.0,0.1,26.0
+NT-11119,2026-08-20,LED Desk Lamp,Home,East,J. Mills,6,39.0,0.05,21.5
+NT-11120,2026-08-20,LED Desk Lamp,Home,North,J. Mills,15,39.0,0,21.5
+NT-11121,2026-08-20,Cotton Throw Blanket,Home,East,J. Mills,10,45.0,0,26.0
+NT-11122,2026-08-21,Cotton Throw Blanket,Home,North,J. Mills,4,45.0,0.15,26.0
+NT-11123,2026-08-21,Canvas Tote Bag,Travel,South,R. Stone,4,16.0,0,7.3
+NT-11124,2026-08-21,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0.1,6.1
+NT-11125,2026-08-21,Bamboo Cutting Board,Kitchen,East,L. Brooks,4,24.0,0.1,12.9
+NT-11126,2026-08-21,Steel Water Bottle,Kitchen,East,J. Mills,2,18.0,0,9.2
+NT-11127,2026-08-21,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-11128,2026-08-22,Notebook Pack of 5,Office,North,A. Carter,2,14.0,0.05,6.1
+NT-11129,2026-08-22,Cotton Throw Blanket,Home,West,T. Hayes,10,45.0,0.05,26.0
+NT-11130,2026-08-22,Travel Backpack,Travel,North,J. Mills,4,64.0,0,37.5
+NT-11131,2026-08-22,Laptop Stand,Office,West,T. Hayes,10,36.0,0,19.0
+NT-11132,2026-08-22,Cotton Throw Blanket,Home,East,L. Brooks,4,45.0,0,26.0
+NT-11133,2026-08-22,Laptop Stand,Office,West,T. Hayes,2,36.0,0.1,19.0
+NT-11134,2026-08-22,Cotton Throw Blanket,Home,North,A. Carter,10,45.0,0,26.0
+NT-11135,2026-08-23,Travel Backpack,Travel,South,R. Stone,6,64.0,0.15,37.5
+NT-11136,2026-08-23,Packing Cube Set,Travel,East,J. Mills,10,29.0,0,14.8
+NT-11137,2026-08-23,Glass Food Container Set,Kitchen,West,T. Hayes,6,32.0,0,18.4
+NT-11138,2026-08-24,Travel Backpack,Travel,North,J. Mills,4,64.0,0,37.5
+NT-11139,2026-08-24,Desk Organizer,Office,South,R. Stone,10,22.0,0.05,11.4
+NT-11140,2026-08-24,Bamboo Cutting Board,Kitchen,East,J. Mills,15,24.0,0,12.9
+NT-11141,2026-08-24,Cotton Throw Blanket,Home,North,J. Mills,4,45.0,0.05,26.0
+NT-11142,2026-08-24,Bamboo Cutting Board,Kitchen,South,R. Stone,4,24.0,0.1,12.9
+NT-11143,2026-08-24,Notebook Pack of 5,Office,North,A. Carter,15,14.0,0.1,6.1
+NT-11144,2026-08-25,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0,6.1
+NT-11145,2026-08-25,Canvas Tote Bag,Travel,East,L. Brooks,6,16.0,0,7.3
+NT-11146,2026-08-25,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0.1,9.2
+NT-11147,2026-08-25,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0,6.1
+NT-11148,2026-08-25,Travel Backpack,Travel,North,A. Carter,2,64.0,0,37.5
+NT-11149,2026-08-26,Steel Water Bottle,Kitchen,West,T. Hayes,4,18.0,0.15,9.2
+NT-11150,2026-08-26,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0,6.1
+NT-11151,2026-08-26,Packing Cube Set,Travel,South,R. Stone,10,29.0,0,14.8
+NT-11152,2026-08-26,Desk Organizer,Office,West,T. Hayes,2,22.0,0,11.4
+NT-11153,2026-08-26,Laptop Stand,Office,East,L. Brooks,10,36.0,0.1,19.0
+NT-11154,2026-08-26,Travel Backpack,Travel,North,A. Carter,24,64.0,0.1,37.5
+NT-11155,2026-08-27,LED Desk Lamp,Home,South,R. Stone,6,39.0,0,21.5
+NT-11156,2026-08-27,Packing Cube Set,Travel,East,L. Brooks,4,29.0,0,14.8
+NT-11157,2026-08-27,Bamboo Cutting Board,Kitchen,North,A. Carter,2,24.0,0,12.9
+NT-11158,2026-08-28,LED Desk Lamp,Home,West,T. Hayes,4,39.0,0,21.5
+NT-11159,2026-08-28,LED Desk Lamp,Home,East,J. Mills,10,39.0,0,21.5
+NT-11160,2026-08-28,Packing Cube Set,Travel,West,T. Hayes,10,29.0,0,14.8
+NT-11161,2026-08-28,Cotton Throw Blanket,Home,West,T. Hayes,6,45.0,0,26.0
+NT-11162,2026-08-29,Bamboo Cutting Board,Kitchen,East,J. Mills,6,24.0,0.15,12.9
+NT-11163,2026-08-29,Glass Food Container Set,Kitchen,East,J. Mills,6,32.0,0.05,18.4
+NT-11164,2026-08-29,Steel Water Bottle,Kitchen,North,J. Mills,10,18.0,0,9.2
+NT-11165,2026-08-29,Bamboo Cutting Board,Kitchen,South,R. Stone,4,24.0,0,12.9
+NT-11166,2026-08-29,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0,21.5
+NT-11167,2026-08-29,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-11168,2026-08-29,Canvas Tote Bag,Travel,South,R. Stone,15,16.0,0,7.3
+NT-11169,2026-08-29,Bamboo Cutting Board,Kitchen,South,R. Stone,6,24.0,0.1,12.9
+NT-11170,2026-08-30,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-11171,2026-08-30,Travel Backpack,Travel,East,J. Mills,15,64.0,0,37.5
+NT-11172,2026-08-31,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0,6.1
+NT-11173,2026-08-31,Laptop Stand,Office,East,J. Mills,4,36.0,0.05,19.0
+NT-11174,2026-08-31,Wall Clock,Home,West,T. Hayes,10,28.0,0,15.1
+NT-11175,2026-08-31,Bamboo Cutting Board,Kitchen,East,L. Brooks,10,24.0,0,12.9
+NT-11176,2026-08-31,LED Desk Lamp,Home,North,J. Mills,15,39.0,0,21.5
+NT-11177,2026-09-01,LED Desk Lamp,Home,North,A. Carter,6,39.0,0,21.5
+NT-11178,2026-09-01,Travel Backpack,Travel,West,T. Hayes,4,64.0,0,37.5
+NT-11179,2026-09-01,Laptop Stand,Office,East,L. Brooks,4,36.0,0,19.0
+NT-11180,2026-09-01,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0,12.9
+NT-11181,2026-09-01,Travel Backpack,Travel,North,J. Mills,6,64.0,0,37.5
+NT-11182,2026-09-01,Laptop Stand,Office,West,T. Hayes,15,36.0,0,19.0
+NT-11183,2026-09-01,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0,7.3
+NT-11184,2026-09-01,Bamboo Cutting Board,Kitchen,South,R. Stone,10,24.0,0.05,12.9
+NT-11185,2026-09-02,LED Desk Lamp,Home,North,A. Carter,4,39.0,0,21.5
+NT-11186,2026-09-02,Laptop Stand,Office,West,T. Hayes,10,36.0,0,19.0
+NT-11187,2026-09-02,LED Desk Lamp,Home,East,L. Brooks,4,39.0,0,21.5
+NT-11188,2026-09-02,Steel Water Bottle,Kitchen,West,T. Hayes,24,18.0,0,9.2
+NT-11189,2026-09-02,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0.05,7.3
+NT-11190,2026-09-03,Cotton Throw Blanket,Home,East,J. Mills,4,45.0,0.1,26.0
+NT-11191,2026-09-03,Canvas Tote Bag,Travel,East,L. Brooks,10,16.0,0,7.3
+NT-11192,2026-09-03,Laptop Stand,Office,North,J. Mills,2,36.0,0,19.0
+NT-11193,2026-09-03,LED Desk Lamp,Home,South,R. Stone,2,39.0,0.15,21.5
+NT-11194,2026-09-03,Notebook Pack of 5,Office,North,A. Carter,10,14.0,0,6.1
+NT-11195,2026-09-04,Desk Organizer,Office,North,A. Carter,6,22.0,0.05,11.4
+NT-11196,2026-09-04,Glass Food Container Set,Kitchen,North,A. Carter,6,32.0,0,18.4
+NT-11197,2026-09-04,Notebook Pack of 5,Office,South,R. Stone,4,14.0,0,6.1
+NT-11198,2026-09-04,LED Desk Lamp,Home,South,R. Stone,2,39.0,0.05,21.5
+NT-11199,2026-09-04,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0,7.3
+NT-11200,2026-09-04,Notebook Pack of 5,Office,North,J. Mills,6,14.0,0,6.1
+NT-11201,2026-09-05,LED Desk Lamp,Home,North,J. Mills,10,39.0,0.05,21.5
+NT-11202,2026-09-05,LED Desk Lamp,Home,North,A. Carter,10,39.0,0.1,21.5
+NT-11203,2026-09-05,Cotton Throw Blanket,Home,East,L. Brooks,15,45.0,0,26.0
+NT-11204,2026-09-05,Laptop Stand,Office,East,L. Brooks,10,36.0,0,19.0
+NT-11205,2026-09-05,Travel Backpack,Travel,East,L. Brooks,2,64.0,0.15,37.5
+NT-11206,2026-09-06,Steel Water Bottle,Kitchen,North,J. Mills,15,18.0,0,9.2
+NT-11207,2026-09-06,LED Desk Lamp,Home,South,R. Stone,2,39.0,0,21.5
+NT-11208,2026-09-07,Notebook Pack of 5,Office,South,R. Stone,2,14.0,0,6.1
+NT-11209,2026-09-07,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0.1,7.3
+NT-11210,2026-09-07,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0,6.1
+NT-11211,2026-09-07,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0,12.9
+NT-11212,2026-09-07,Laptop Stand,Office,East,J. Mills,4,36.0,0,19.0
+NT-11213,2026-09-08,Wall Clock,Home,North,J. Mills,4,28.0,0.1,15.1
+NT-11214,2026-09-08,Laptop Stand,Office,South,R. Stone,6,36.0,0.05,19.0
+NT-11215,2026-09-08,LED Desk Lamp,Home,West,T. Hayes,6,39.0,0.05,21.5
+NT-11216,2026-09-08,LED Desk Lamp,Home,North,J. Mills,4,39.0,0.05,21.5
+NT-11217,2026-09-08,Wall Clock,Home,East,L. Brooks,4,28.0,0,15.1
+NT-11218,2026-09-09,Canvas Tote Bag,Travel,North,A. Carter,6,16.0,0.05,7.3
+NT-11219,2026-09-09,Canvas Tote Bag,Travel,North,J. Mills,24,16.0,0,7.3
+NT-11220,2026-09-09,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-11221,2026-09-09,Bamboo Cutting Board,Kitchen,East,L. Brooks,4,24.0,0,12.9
+NT-11222,2026-09-09,Notebook Pack of 5,Office,East,L. Brooks,6,14.0,0.05,6.1
+NT-11223,2026-09-10,Cotton Throw Blanket,Home,West,T. Hayes,6,45.0,0,26.0
+NT-11224,2026-09-10,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0,6.1
+NT-11225,2026-09-10,Notebook Pack of 5,Office,North,J. Mills,15,14.0,0,6.1
+NT-11226,2026-09-10,Desk Organizer,Office,East,L. Brooks,10,22.0,0,11.4
+NT-11227,2026-09-10,LED Desk Lamp,Home,South,R. Stone,6,39.0,0,21.5
+NT-11228,2026-09-10,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-11229,2026-09-10,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0,7.3
+NT-11230,2026-09-11,Steel Water Bottle,Kitchen,East,L. Brooks,4,18.0,0,9.2
+NT-11231,2026-09-11,Laptop Stand,Office,South,R. Stone,24,36.0,0.1,19.0
+NT-11232,2026-09-11,Laptop Stand,Office,North,J. Mills,10,36.0,0,19.0
+NT-11233,2026-09-11,Travel Backpack,Travel,West,T. Hayes,6,64.0,0,37.5
+NT-11234,2026-09-11,Bamboo Cutting Board,Kitchen,West,T. Hayes,24,24.0,0,12.9
+NT-11235,2026-09-11,Laptop Stand,Office,North,J. Mills,4,36.0,0.05,19.0
+NT-11236,2026-09-12,Packing Cube Set,Travel,South,R. Stone,10,29.0,0.05,14.8
+NT-11237,2026-09-12,Desk Organizer,Office,South,R. Stone,10,22.0,0,11.4
+NT-11238,2026-09-12,Bamboo Cutting Board,Kitchen,North,A. Carter,6,24.0,0,12.9
+NT-11239,2026-09-12,Steel Water Bottle,Kitchen,East,L. Brooks,6,18.0,0,9.2
+NT-11240,2026-09-12,Cotton Throw Blanket,Home,West,T. Hayes,10,45.0,0,26.0
+NT-11241,2026-09-12,Steel Water Bottle,Kitchen,West,T. Hayes,15,18.0,0.05,9.2
+NT-11242,2026-09-13,Wall Clock,Home,South,R. Stone,6,28.0,0.15,15.1
+NT-11243,2026-09-13,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0.05,6.1
+NT-11244,2026-09-13,LED Desk Lamp,Home,North,J. Mills,6,39.0,0,21.5
+NT-11245,2026-09-13,Glass Food Container Set,Kitchen,South,R. Stone,10,32.0,0.05,18.4
+NT-11246,2026-09-13,Laptop Stand,Office,North,A. Carter,6,36.0,0,19.0
+NT-11247,2026-09-14,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0,9.2
+NT-11248,2026-09-14,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0,6.1
+NT-11249,2026-09-14,Glass Food Container Set,Kitchen,West,T. Hayes,15,32.0,0,18.4
+NT-11250,2026-09-14,Cotton Throw Blanket,Home,South,R. Stone,15,45.0,0.1,26.0
+NT-11251,2026-09-14,Bamboo Cutting Board,Kitchen,West,T. Hayes,10,24.0,0,12.9
+NT-11252,2026-09-14,Laptop Stand,Office,South,R. Stone,2,36.0,0,19.0
+NT-11253,2026-09-14,Steel Water Bottle,Kitchen,East,L. Brooks,6,18.0,0,9.2
+NT-11254,2026-09-14,Travel Backpack,Travel,East,J. Mills,6,64.0,0,37.5
+NT-11255,2026-09-15,Cotton Throw Blanket,Home,East,J. Mills,10,45.0,0,26.0
+NT-11256,2026-09-15,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0.1,6.1
+NT-11257,2026-09-15,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0,7.3
+NT-11258,2026-09-15,Glass Food Container Set,Kitchen,North,A. Carter,24,32.0,0,18.4
+NT-11259,2026-09-15,Travel Backpack,Travel,North,J. Mills,4,64.0,0.15,37.5
+NT-11260,2026-09-16,Travel Backpack,Travel,North,A. Carter,4,64.0,0,37.5
+NT-11261,2026-09-16,Wall Clock,Home,West,T. Hayes,6,28.0,0,15.1
+NT-11262,2026-09-16,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0,6.1
+NT-11263,2026-09-16,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-11264,2026-09-16,Notebook Pack of 5,Office,East,L. Brooks,4,14.0,0.05,6.1
+NT-11265,2026-09-17,Wall Clock,Home,East,J. Mills,4,28.0,0.1,15.1
+NT-11266,2026-09-17,Glass Food Container Set,Kitchen,North,A. Carter,4,32.0,0,18.4
+NT-11267,2026-09-17,LED Desk Lamp,Home,North,A. Carter,2,39.0,0,21.5
+NT-11268,2026-09-17,Cotton Throw Blanket,Home,East,J. Mills,4,45.0,0.05,26.0
+NT-11269,2026-09-18,Bamboo Cutting Board,Kitchen,East,L. Brooks,10,24.0,0,12.9
+NT-11270,2026-09-18,Desk Organizer,Office,North,J. Mills,6,22.0,0.05,11.4
+NT-11271,2026-09-18,LED Desk Lamp,Home,East,L. Brooks,6,39.0,0,21.5
+NT-11272,2026-09-18,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-11273,2026-09-18,Laptop Stand,Office,North,J. Mills,6,36.0,0,19.0
+NT-11274,2026-09-19,Canvas Tote Bag,Travel,East,L. Brooks,10,16.0,0.1,7.3
+NT-11275,2026-09-19,LED Desk Lamp,Home,East,L. Brooks,15,39.0,0.05,21.5
+NT-11276,2026-09-19,Packing Cube Set,Travel,North,J. Mills,2,29.0,0,14.8
+NT-11277,2026-09-19,Travel Backpack,Travel,East,J. Mills,4,64.0,0.05,37.5
+NT-11278,2026-09-19,Travel Backpack,Travel,South,R. Stone,10,64.0,0.05,37.5
+NT-11279,2026-09-20,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0,21.5
+NT-11280,2026-09-20,Laptop Stand,Office,West,T. Hayes,10,36.0,0,19.0
+NT-11281,2026-09-20,Steel Water Bottle,Kitchen,South,R. Stone,15,18.0,0.1,9.2
+NT-11282,2026-09-20,Bamboo Cutting Board,Kitchen,East,L. Brooks,2,24.0,0,12.9
+NT-11283,2026-09-21,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0,9.2
+NT-11284,2026-09-21,Notebook Pack of 5,Office,North,A. Carter,6,14.0,0.05,6.1
+NT-11285,2026-09-21,LED Desk Lamp,Home,South,R. Stone,6,39.0,0.05,21.5
+NT-11286,2026-09-21,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0.05,6.1
+NT-11287,2026-09-21,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0,7.3
+NT-11288,2026-09-22,Wall Clock,Home,North,J. Mills,15,28.0,0.1,15.1
+NT-11289,2026-09-22,Glass Food Container Set,Kitchen,West,T. Hayes,4,32.0,0,18.4
+NT-11290,2026-09-22,Desk Organizer,Office,North,A. Carter,2,22.0,0,11.4
+NT-11291,2026-09-22,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0.05,6.1
+NT-11292,2026-09-23,Canvas Tote Bag,Travel,East,L. Brooks,6,16.0,0,7.3
+NT-11293,2026-09-23,Steel Water Bottle,Kitchen,South,R. Stone,15,18.0,0.05,9.2
+NT-11294,2026-09-23,Canvas Tote Bag,Travel,West,T. Hayes,4,16.0,0.05,7.3
+NT-11295,2026-09-23,Wall Clock,Home,North,A. Carter,4,28.0,0.05,15.1
+NT-11296,2026-09-23,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0.1,9.2
+NT-11297,2026-09-24,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0,7.3
+NT-11298,2026-09-24,Laptop Stand,Office,West,T. Hayes,2,36.0,0,19.0
+NT-11299,2026-09-24,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0,7.3
+NT-11300,2026-09-24,Steel Water Bottle,Kitchen,South,R. Stone,10,18.0,0,9.2
+NT-11301,2026-09-24,Glass Food Container Set,Kitchen,West,T. Hayes,6,32.0,0.1,18.4
+NT-11302,2026-09-25,Wall Clock,Home,North,J. Mills,15,28.0,0,15.1
+NT-11303,2026-09-25,Bamboo Cutting Board,Kitchen,East,J. Mills,10,24.0,0,12.9
+NT-11304,2026-09-25,Bamboo Cutting Board,Kitchen,East,L. Brooks,2,24.0,0,12.9
+NT-11305,2026-09-25,Laptop Stand,Office,North,A. Carter,4,36.0,0,19.0
+NT-11306,2026-09-25,Wall Clock,Home,North,J. Mills,15,28.0,0,15.1
+NT-11307,2026-09-25,Laptop Stand,Office,North,A. Carter,10,36.0,0,19.0
+NT-11308,2026-09-25,Steel Water Bottle,Kitchen,West,T. Hayes,4,18.0,0,9.2
+NT-11309,2026-09-26,Cotton Throw Blanket,Home,South,R. Stone,6,45.0,0,26.0
+NT-11310,2026-09-26,Notebook Pack of 5,Office,West,T. Hayes,6,14.0,0.1,6.1
+NT-11311,2026-09-26,Cotton Throw Blanket,Home,East,L. Brooks,6,45.0,0,26.0
+NT-11312,2026-09-26,LED Desk Lamp,Home,South,R. Stone,10,39.0,0,21.5
+NT-11313,2026-09-26,Laptop Stand,Office,West,T. Hayes,6,36.0,0.15,19.0
+NT-11314,2026-09-27,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0,7.3
+NT-11315,2026-09-27,Cotton Throw Blanket,Home,East,L. Brooks,4,45.0,0,26.0
+NT-11316,2026-09-27,Cotton Throw Blanket,Home,North,A. Carter,6,45.0,0.05,26.0
+NT-11317,2026-09-28,Laptop Stand,Office,North,J. Mills,10,36.0,0.05,19.0
+NT-11318,2026-09-28,Steel Water Bottle,Kitchen,South,R. Stone,10,18.0,0,9.2
+NT-11319,2026-09-28,Packing Cube Set,Travel,North,J. Mills,4,29.0,0.05,14.8
+NT-11320,2026-09-28,Laptop Stand,Office,West,T. Hayes,15,36.0,0,19.0
+NT-11321,2026-09-28,Laptop Stand,Office,East,L. Brooks,2,36.0,0,19.0
+NT-11322,2026-09-28,Packing Cube Set,Travel,South,R. Stone,6,29.0,0,14.8
+NT-11323,2026-09-29,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-11324,2026-09-29,Cotton Throw Blanket,Home,North,J. Mills,6,45.0,0,26.0
+NT-11325,2026-09-29,Wall Clock,Home,North,A. Carter,4,28.0,0,15.1
+NT-11326,2026-09-29,Desk Organizer,Office,North,A. Carter,2,22.0,0,11.4
+NT-11327,2026-09-30,Laptop Stand,Office,South,R. Stone,10,36.0,0.05,19.0
+NT-11328,2026-09-30,Notebook Pack of 5,Office,North,J. Mills,6,14.0,0,6.1
+NT-11329,2026-09-30,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0,6.1
+NT-11330,2026-09-30,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0,12.9
+NT-11331,2026-09-30,Laptop Stand,Office,North,A. Carter,4,36.0,0.1,19.0
+NT-11332,2026-09-30,Steel Water Bottle,Kitchen,West,T. Hayes,2,18.0,0,9.2
+NT-11333,2026-10-01,Notebook Pack of 5,Office,East,L. Brooks,6,14.0,0,6.1
+NT-11334,2026-10-01,Desk Organizer,Office,South,R. Stone,4,22.0,0,11.4
+NT-11335,2026-10-01,Bamboo Cutting Board,Kitchen,East,L. Brooks,2,24.0,0.1,12.9
+NT-11336,2026-10-01,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0,9.2
+NT-11337,2026-10-01,Laptop Stand,Office,East,J. Mills,10,36.0,0.1,19.0
+NT-11338,2026-10-01,Travel Backpack,Travel,North,A. Carter,2,64.0,0,37.5
+NT-11339,2026-10-02,Notebook Pack of 5,Office,East,J. Mills,2,14.0,0,6.1
+NT-11340,2026-10-02,Canvas Tote Bag,Travel,North,A. Carter,15,16.0,0,7.3
+NT-11341,2026-10-02,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0.05,9.2
+NT-11342,2026-10-02,Desk Organizer,Office,East,L. Brooks,6,22.0,0.1,11.4
+NT-11343,2026-10-02,Wall Clock,Home,North,A. Carter,6,28.0,0,15.1
+NT-11344,2026-10-02,LED Desk Lamp,Home,East,J. Mills,10,39.0,0.15,21.5
+NT-11345,2026-10-02,Glass Food Container Set,Kitchen,East,L. Brooks,15,32.0,0,18.4
+NT-11346,2026-10-02,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0,6.1
+NT-11347,2026-10-03,Packing Cube Set,Travel,East,J. Mills,4,29.0,0,14.8
+NT-11348,2026-10-03,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0,7.3
+NT-11349,2026-10-03,Bamboo Cutting Board,Kitchen,East,L. Brooks,4,24.0,0,12.9
+NT-11350,2026-10-03,Cotton Throw Blanket,Home,East,J. Mills,15,45.0,0,26.0
+NT-11351,2026-10-04,Glass Food Container Set,Kitchen,North,A. Carter,15,32.0,0,18.4
+NT-11352,2026-10-04,Canvas Tote Bag,Travel,East,L. Brooks,4,16.0,0,7.3
+NT-11353,2026-10-04,LED Desk Lamp,Home,South,R. Stone,10,39.0,0,21.5
+NT-11354,2026-10-04,Steel Water Bottle,Kitchen,East,J. Mills,4,18.0,0,9.2
+NT-11355,2026-10-04,Steel Water Bottle,Kitchen,North,J. Mills,15,18.0,0,9.2
+NT-11356,2026-10-05,LED Desk Lamp,Home,East,L. Brooks,10,39.0,0.15,21.5
+NT-11357,2026-10-05,Steel Water Bottle,Kitchen,North,J. Mills,15,18.0,0,9.2
+NT-11358,2026-10-05,Steel Water Bottle,Kitchen,South,R. Stone,10,18.0,0.15,9.2
+NT-11359,2026-10-05,Packing Cube Set,Travel,South,R. Stone,6,29.0,0.05,14.8
+NT-11360,2026-10-05,Wall Clock,Home,West,T. Hayes,6,28.0,0.05,15.1
+NT-11361,2026-10-05,Notebook Pack of 5,Office,West,T. Hayes,4,14.0,0,6.1
+NT-11362,2026-10-06,LED Desk Lamp,Home,South,R. Stone,4,39.0,0,21.5
+NT-11363,2026-10-06,Travel Backpack,Travel,East,J. Mills,4,64.0,0,37.5
+NT-11364,2026-10-06,Notebook Pack of 5,Office,South,R. Stone,6,14.0,0.1,6.1
+NT-11365,2026-10-06,Laptop Stand,Office,North,A. Carter,6,36.0,0.05,19.0
+NT-11366,2026-10-06,Cotton Throw Blanket,Home,East,L. Brooks,2,45.0,0,26.0
+NT-11367,2026-10-07,Travel Backpack,Travel,East,J. Mills,15,64.0,0.05,37.5
+NT-11368,2026-10-07,Desk Organizer,Office,South,R. Stone,2,22.0,0.05,11.4
+NT-11369,2026-10-07,Packing Cube Set,Travel,East,J. Mills,2,29.0,0,14.8
+NT-11370,2026-10-07,Notebook Pack of 5,Office,East,J. Mills,15,14.0,0,6.1
+NT-11371,2026-10-07,Steel Water Bottle,Kitchen,East,L. Brooks,6,18.0,0.15,9.2
+NT-11372,2026-10-08,Steel Water Bottle,Kitchen,East,L. Brooks,4,18.0,0,9.2
+NT-11373,2026-10-08,LED Desk Lamp,Home,South,R. Stone,2,39.0,0,21.5
+NT-11374,2026-10-08,Desk Organizer,Office,South,R. Stone,4,22.0,0,11.4
+NT-11375,2026-10-08,Wall Clock,Home,West,T. Hayes,4,28.0,0,15.1
+NT-11376,2026-10-08,Wall Clock,Home,East,L. Brooks,6,28.0,0.05,15.1
+NT-11377,2026-10-08,LED Desk Lamp,Home,North,A. Carter,6,39.0,0.05,21.5
+NT-11378,2026-10-08,Wall Clock,Home,East,J. Mills,24,28.0,0.15,15.1
+NT-11379,2026-10-09,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0.05,6.1
+NT-11380,2026-10-09,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-11381,2026-10-09,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0.05,6.1
+NT-11382,2026-10-09,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-11383,2026-10-09,Bamboo Cutting Board,Kitchen,South,R. Stone,2,24.0,0.05,12.9
+NT-11384,2026-10-09,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0.1,18.4
+NT-11385,2026-10-10,Glass Food Container Set,Kitchen,West,T. Hayes,10,32.0,0,18.4
+NT-11386,2026-10-10,Steel Water Bottle,Kitchen,South,R. Stone,2,18.0,0,9.2
+NT-11387,2026-10-10,Laptop Stand,Office,North,J. Mills,2,36.0,0.05,19.0
+NT-11388,2026-10-10,LED Desk Lamp,Home,East,J. Mills,6,39.0,0,21.5
+NT-11389,2026-10-10,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0,7.3
+NT-11390,2026-10-11,Travel Backpack,Travel,South,R. Stone,6,64.0,0.05,37.5
+NT-11391,2026-10-11,LED Desk Lamp,Home,East,J. Mills,10,39.0,0,21.5
+NT-11392,2026-10-11,Packing Cube Set,Travel,South,R. Stone,4,29.0,0,14.8
+NT-11393,2026-10-11,Notebook Pack of 5,Office,East,L. Brooks,2,14.0,0,6.1
+NT-11394,2026-10-12,Desk Organizer,Office,East,J. Mills,2,22.0,0.15,11.4
+NT-11395,2026-10-12,Travel Backpack,Travel,East,L. Brooks,10,64.0,0,37.5
+NT-11396,2026-10-12,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0.05,6.1
+NT-11397,2026-10-12,Wall Clock,Home,South,R. Stone,24,28.0,0.05,15.1
+NT-11398,2026-10-12,LED Desk Lamp,Home,South,R. Stone,4,39.0,0,21.5
+NT-11399,2026-10-12,Bamboo Cutting Board,Kitchen,North,A. Carter,6,24.0,0.1,12.9
+NT-11400,2026-10-13,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0,6.1
+NT-11401,2026-10-13,Canvas Tote Bag,Travel,East,L. Brooks,2,16.0,0,7.3
+NT-11402,2026-10-13,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0,7.3
+NT-11403,2026-10-13,Canvas Tote Bag,Travel,North,J. Mills,6,16.0,0,7.3
+NT-11404,2026-10-13,LED Desk Lamp,Home,South,R. Stone,4,39.0,0,21.5
+NT-11405,2026-10-13,Travel Backpack,Travel,North,A. Carter,6,64.0,0,37.5
+NT-11406,2026-10-14,Canvas Tote Bag,Travel,South,R. Stone,10,16.0,0.15,7.3
+NT-11407,2026-10-14,Notebook Pack of 5,Office,North,J. Mills,6,14.0,0.15,6.1
+NT-11408,2026-10-14,Travel Backpack,Travel,East,L. Brooks,6,64.0,0,37.5
+NT-11409,2026-10-14,Packing Cube Set,Travel,South,R. Stone,4,29.0,0,14.8
+NT-11410,2026-10-15,Notebook Pack of 5,Office,West,T. Hayes,15,14.0,0.05,6.1
+NT-11411,2026-10-15,Desk Organizer,Office,East,J. Mills,6,22.0,0,11.4
+NT-11412,2026-10-15,Glass Food Container Set,Kitchen,South,R. Stone,6,32.0,0,18.4
+NT-11413,2026-10-15,LED Desk Lamp,Home,West,T. Hayes,4,39.0,0,21.5
+NT-11414,2026-10-15,Desk Organizer,Office,South,R. Stone,6,22.0,0,11.4
+NT-11415,2026-10-16,Desk Organizer,Office,East,J. Mills,15,22.0,0,11.4
+NT-11416,2026-10-16,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-11417,2026-10-16,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0,21.5
+NT-11418,2026-10-16,Bamboo Cutting Board,Kitchen,North,A. Carter,6,24.0,0,12.9
+NT-11419,2026-10-16,Cotton Throw Blanket,Home,South,R. Stone,10,45.0,0,26.0
+NT-11420,2026-10-17,Glass Food Container Set,Kitchen,East,J. Mills,4,32.0,0,18.4
+NT-11421,2026-10-17,Notebook Pack of 5,Office,West,T. Hayes,4,14.0,0,6.1
+NT-11422,2026-10-17,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0,6.1
+NT-11423,2026-10-17,Laptop Stand,Office,East,L. Brooks,10,36.0,0.05,19.0
+NT-11424,2026-10-17,Wall Clock,Home,South,R. Stone,15,28.0,0,15.1
+NT-11425,2026-10-17,Notebook Pack of 5,Office,South,R. Stone,15,14.0,0,6.1
+NT-11426,2026-10-17,Canvas Tote Bag,Travel,North,A. Carter,2,16.0,0,7.3
+NT-11427,2026-10-18,Desk Organizer,Office,West,T. Hayes,15,22.0,0,11.4
+NT-11428,2026-10-18,Bamboo Cutting Board,Kitchen,South,R. Stone,2,24.0,0,12.9
+NT-11429,2026-10-18,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0,21.5
+NT-11430,2026-10-18,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-11431,2026-10-19,LED Desk Lamp,Home,South,R. Stone,10,39.0,0.1,21.5
+NT-11432,2026-10-19,Packing Cube Set,Travel,East,L. Brooks,4,29.0,0,14.8
+NT-11433,2026-10-19,Steel Water Bottle,Kitchen,South,R. Stone,6,18.0,0,9.2
+NT-11434,2026-10-19,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0,6.1
+NT-11435,2026-10-19,Laptop Stand,Office,North,A. Carter,24,36.0,0,19.0
+NT-11436,2026-10-19,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0.05,7.3
+NT-11437,2026-10-20,LED Desk Lamp,Home,North,A. Carter,10,39.0,0.1,21.5
+NT-11438,2026-10-20,Desk Organizer,Office,East,J. Mills,10,22.0,0,11.4
+NT-11439,2026-10-20,Glass Food Container Set,Kitchen,South,R. Stone,4,32.0,0.1,18.4
+NT-11440,2026-10-20,LED Desk Lamp,Home,South,R. Stone,6,39.0,0,21.5
+NT-11441,2026-10-20,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0.05,9.2
+NT-11442,2026-10-20,Glass Food Container Set,Kitchen,North,A. Carter,10,32.0,0.1,18.4
+NT-11443,2026-10-21,LED Desk Lamp,Home,West,T. Hayes,2,39.0,0,21.5
+NT-11444,2026-10-21,Steel Water Bottle,Kitchen,West,T. Hayes,10,18.0,0.05,9.2
+NT-11445,2026-10-21,Glass Food Container Set,Kitchen,East,J. Mills,10,32.0,0.05,18.4
+NT-11446,2026-10-21,Packing Cube Set,Travel,West,T. Hayes,4,29.0,0,14.8
+NT-11447,2026-10-21,Laptop Stand,Office,East,L. Brooks,4,36.0,0.05,19.0
+NT-11448,2026-10-21,Cotton Throw Blanket,Home,South,R. Stone,2,45.0,0,26.0
+NT-11449,2026-10-22,Laptop Stand,Office,South,R. Stone,4,36.0,0,19.0
+NT-11450,2026-10-22,Bamboo Cutting Board,Kitchen,West,T. Hayes,2,24.0,0,12.9
+NT-11451,2026-10-22,Cotton Throw Blanket,Home,West,T. Hayes,24,45.0,0,26.0
+NT-11452,2026-10-22,Canvas Tote Bag,Travel,North,J. Mills,10,16.0,0.05,7.3
+NT-11453,2026-10-23,Travel Backpack,Travel,East,L. Brooks,15,64.0,0,37.5
+NT-11454,2026-10-23,Wall Clock,Home,East,L. Brooks,10,28.0,0.05,15.1
+NT-11455,2026-10-23,Travel Backpack,Travel,West,T. Hayes,6,64.0,0,37.5
+NT-11456,2026-10-23,Travel Backpack,Travel,North,A. Carter,4,64.0,0,37.5
+NT-11457,2026-10-23,Bamboo Cutting Board,Kitchen,East,L. Brooks,4,24.0,0.05,12.9
+NT-11458,2026-10-24,Bamboo Cutting Board,Kitchen,East,L. Brooks,6,24.0,0.1,12.9
+NT-11459,2026-10-24,Glass Food Container Set,Kitchen,East,J. Mills,2,32.0,0.1,18.4
+NT-11460,2026-10-24,LED Desk Lamp,Home,North,A. Carter,6,39.0,0,21.5
+NT-11461,2026-10-24,Travel Backpack,Travel,South,R. Stone,2,64.0,0.15,37.5
+NT-11462,2026-10-24,Travel Backpack,Travel,East,L. Brooks,6,64.0,0,37.5
+NT-11463,2026-10-24,Packing Cube Set,Travel,North,J. Mills,6,29.0,0.05,14.8
+NT-11464,2026-10-24,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0.15,9.2
+NT-11465,2026-10-25,Notebook Pack of 5,Office,North,A. Carter,4,14.0,0,6.1
+NT-11466,2026-10-25,Wall Clock,Home,North,A. Carter,24,28.0,0,15.1
+NT-11467,2026-10-25,Steel Water Bottle,Kitchen,West,T. Hayes,24,18.0,0,9.2
+NT-11468,2026-10-25,Glass Food Container Set,Kitchen,North,A. Carter,4,32.0,0,18.4
+NT-11469,2026-10-26,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0,6.1
+NT-11470,2026-10-26,Steel Water Bottle,Kitchen,North,A. Carter,10,18.0,0,9.2
+NT-11471,2026-10-26,Cotton Throw Blanket,Home,West,T. Hayes,4,45.0,0.1,26.0
+NT-11472,2026-10-26,Cotton Throw Blanket,Home,East,J. Mills,4,45.0,0,26.0
+NT-11473,2026-10-26,Notebook Pack of 5,Office,East,L. Brooks,2,14.0,0,6.1
+NT-11474,2026-10-26,Canvas Tote Bag,Travel,South,R. Stone,2,16.0,0.05,7.3
+NT-11475,2026-10-27,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0,21.5
+NT-11476,2026-10-27,Notebook Pack of 5,Office,South,R. Stone,2,14.0,0.05,6.1
+NT-11477,2026-10-27,Steel Water Bottle,Kitchen,South,R. Stone,15,18.0,0,9.2
+NT-11478,2026-10-27,Desk Organizer,Office,North,A. Carter,10,22.0,0,11.4
+NT-11479,2026-10-27,Canvas Tote Bag,Travel,North,A. Carter,2,16.0,0,7.3
+NT-11480,2026-10-28,LED Desk Lamp,Home,North,A. Carter,6,39.0,0.05,21.5
+NT-11481,2026-10-28,Cotton Throw Blanket,Home,South,R. Stone,24,45.0,0.05,26.0
+NT-11482,2026-10-28,Notebook Pack of 5,Office,North,J. Mills,4,14.0,0,6.1
+NT-11483,2026-10-28,Glass Food Container Set,Kitchen,North,J. Mills,15,32.0,0,18.4
+NT-11484,2026-10-28,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0.05,7.3
+NT-11485,2026-10-28,Laptop Stand,Office,North,J. Mills,4,36.0,0.1,19.0
+NT-11486,2026-10-29,Glass Food Container Set,Kitchen,East,L. Brooks,4,32.0,0.05,18.4
+NT-11487,2026-10-29,Bamboo Cutting Board,Kitchen,South,R. Stone,15,24.0,0.15,12.9
+NT-11488,2026-10-29,Steel Water Bottle,Kitchen,South,R. Stone,15,18.0,0.05,9.2
+NT-11489,2026-10-29,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0.15,6.1
+NT-11490,2026-10-29,Laptop Stand,Office,East,L. Brooks,6,36.0,0,19.0
+NT-11491,2026-10-29,Desk Organizer,Office,South,R. Stone,24,22.0,0,11.4
+NT-11492,2026-10-29,Laptop Stand,Office,South,R. Stone,6,36.0,0.05,19.0
+NT-11493,2026-10-30,LED Desk Lamp,Home,North,A. Carter,15,39.0,0,21.5
+NT-11494,2026-10-30,Steel Water Bottle,Kitchen,North,A. Carter,24,18.0,0.15,9.2
+NT-11495,2026-10-30,LED Desk Lamp,Home,North,J. Mills,6,39.0,0,21.5
+NT-11496,2026-10-30,Steel Water Bottle,Kitchen,East,J. Mills,15,18.0,0.05,9.2
+NT-11497,2026-10-30,Laptop Stand,Office,North,J. Mills,10,36.0,0,19.0
+NT-11498,2026-10-30,Steel Water Bottle,Kitchen,North,A. Carter,4,18.0,0,9.2
+NT-11499,2026-10-30,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0.15,6.1
+NT-11500,2026-10-31,Notebook Pack of 5,Office,South,R. Stone,6,14.0,0.1,6.1
+NT-11501,2026-10-31,Glass Food Container Set,Kitchen,South,R. Stone,10,32.0,0,18.4
+NT-11502,2026-10-31,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0.1,12.9
+NT-11503,2026-10-31,Glass Food Container Set,Kitchen,West,T. Hayes,6,32.0,0,18.4
+NT-11504,2026-10-31,Bamboo Cutting Board,Kitchen,North,J. Mills,4,24.0,0.1,12.9
+NT-11505,2026-11-01,Laptop Stand,Office,East,J. Mills,4,36.0,0,19.0
+NT-11506,2026-11-01,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0,7.3
+NT-11507,2026-11-01,Laptop Stand,Office,North,A. Carter,4,36.0,0.05,19.0
+NT-11508,2026-11-01,Notebook Pack of 5,Office,East,J. Mills,4,14.0,0,6.1
+NT-11509,2026-11-02,LED Desk Lamp,Home,North,J. Mills,24,39.0,0,21.5
+NT-11510,2026-11-02,Travel Backpack,Travel,East,L. Brooks,10,64.0,0,37.5
+NT-11511,2026-11-02,Bamboo Cutting Board,Kitchen,South,R. Stone,6,24.0,0,12.9
+NT-11512,2026-11-02,LED Desk Lamp,Home,East,J. Mills,10,39.0,0,21.5
+NT-11513,2026-11-02,LED Desk Lamp,Home,East,L. Brooks,4,39.0,0,21.5
+NT-11514,2026-11-02,Cotton Throw Blanket,Home,East,L. Brooks,6,45.0,0,26.0
+NT-11515,2026-11-03,Canvas Tote Bag,Travel,East,L. Brooks,4,16.0,0.05,7.3
+NT-11516,2026-11-03,Bamboo Cutting Board,Kitchen,East,J. Mills,24,24.0,0.1,12.9
+NT-11517,2026-11-03,Laptop Stand,Office,West,T. Hayes,24,36.0,0,19.0
+NT-11518,2026-11-03,Glass Food Container Set,Kitchen,South,R. Stone,4,32.0,0,18.4
+NT-11519,2026-11-03,Canvas Tote Bag,Travel,West,T. Hayes,6,16.0,0.15,7.3
+NT-11520,2026-11-03,Glass Food Container Set,Kitchen,East,J. Mills,4,32.0,0,18.4
+NT-11521,2026-11-04,Desk Organizer,Office,North,A. Carter,4,22.0,0.1,11.4
+NT-11522,2026-11-04,Steel Water Bottle,Kitchen,East,J. Mills,2,18.0,0.05,9.2
+NT-11523,2026-11-04,Notebook Pack of 5,Office,East,L. Brooks,2,14.0,0,6.1
+NT-11524,2026-11-04,Laptop Stand,Office,South,R. Stone,10,36.0,0,19.0
+NT-11525,2026-11-04,Bamboo Cutting Board,Kitchen,North,J. Mills,6,24.0,0.05,12.9
+NT-11526,2026-11-04,Canvas Tote Bag,Travel,West,T. Hayes,24,16.0,0.15,7.3
+NT-11527,2026-11-04,Canvas Tote Bag,Travel,North,A. Carter,10,16.0,0,7.3
+NT-11528,2026-11-04,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0,6.1
+NT-11529,2026-11-04,Notebook Pack of 5,Office,West,T. Hayes,24,14.0,0.15,6.1
+NT-11530,2026-11-05,Desk Organizer,Office,South,R. Stone,24,22.0,0.05,11.4
+NT-11531,2026-11-05,Desk Organizer,Office,South,R. Stone,24,22.0,0.1,11.4
+NT-11532,2026-11-05,Desk Organizer,Office,West,T. Hayes,2,22.0,0.1,11.4
+NT-11533,2026-11-05,Glass Food Container Set,Kitchen,North,A. Carter,4,32.0,0,18.4
+NT-11534,2026-11-05,Cotton Throw Blanket,Home,West,T. Hayes,15,45.0,0,26.0
+NT-11535,2026-11-05,Bamboo Cutting Board,Kitchen,North,J. Mills,2,24.0,0.05,12.9
+NT-11536,2026-11-05,Canvas Tote Bag,Travel,West,T. Hayes,15,16.0,0,7.3
+NT-11537,2026-11-06,Canvas Tote Bag,Travel,West,T. Hayes,4,16.0,0.05,7.3
+NT-11538,2026-11-06,Canvas Tote Bag,Travel,East,J. Mills,10,16.0,0,7.3
+NT-11539,2026-11-06,Steel Water Bottle,Kitchen,West,T. Hayes,4,18.0,0,9.2
+NT-11540,2026-11-06,Glass Food Container Set,Kitchen,North,A. Carter,10,32.0,0.05,18.4
+NT-11541,2026-11-06,Steel Water Bottle,Kitchen,East,L. Brooks,2,18.0,0,9.2
+NT-11542,2026-11-06,Cotton Throw Blanket,Home,South,R. Stone,4,45.0,0.05,26.0
+NT-11543,2026-11-06,Notebook Pack of 5,Office,East,J. Mills,2,14.0,0,6.1
+NT-11544,2026-11-07,Laptop Stand,Office,East,J. Mills,15,36.0,0,19.0
+NT-11545,2026-11-07,LED Desk Lamp,Home,East,L. Brooks,2,39.0,0,21.5
+NT-11546,2026-11-07,Packing Cube Set,Travel,South,R. Stone,6,29.0,0.15,14.8
+NT-11547,2026-11-07,Laptop Stand,Office,East,L. Brooks,24,36.0,0,19.0
+NT-11548,2026-11-07,Glass Food Container Set,Kitchen,East,J. Mills,6,32.0,0.05,18.4
+NT-11549,2026-11-07,Cotton Throw Blanket,Home,South,R. Stone,4,45.0,0.05,26.0
+NT-11550,2026-11-07,Notebook Pack of 5,Office,West,T. Hayes,24,14.0,0,6.1
+NT-11551,2026-11-08,Notebook Pack of 5,Office,North,J. Mills,2,14.0,0,6.1
+NT-11552,2026-11-08,Steel Water Bottle,Kitchen,East,L. Brooks,2,18.0,0.05,9.2
+NT-11553,2026-11-08,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-11554,2026-11-08,Desk Organizer,Office,West,T. Hayes,4,22.0,0,11.4
+NT-11555,2026-11-09,Steel Water Bottle,Kitchen,North,J. Mills,6,18.0,0,9.2
+NT-11556,2026-11-09,Glass Food Container Set,Kitchen,East,L. Brooks,2,32.0,0,18.4
+NT-11557,2026-11-09,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0.1,6.1
+NT-11558,2026-11-09,Travel Backpack,Travel,North,A. Carter,4,64.0,0.15,37.5
+NT-11559,2026-11-09,Bamboo Cutting Board,Kitchen,South,R. Stone,2,24.0,0.05,12.9
+NT-11560,2026-11-09,Bamboo Cutting Board,Kitchen,West,T. Hayes,24,24.0,0,12.9
+NT-11561,2026-11-09,Desk Organizer,Office,East,L. Brooks,4,22.0,0.05,11.4
+NT-11562,2026-11-10,Glass Food Container Set,Kitchen,North,A. Carter,15,32.0,0.1,18.4
+NT-11563,2026-11-10,Laptop Stand,Office,West,T. Hayes,15,36.0,0,19.0
+NT-11564,2026-11-10,Travel Backpack,Travel,South,R. Stone,6,64.0,0,37.5
+NT-11565,2026-11-10,Cotton Throw Blanket,Home,North,A. Carter,6,45.0,0,26.0
+NT-11566,2026-11-10,Packing Cube Set,Travel,South,R. Stone,10,29.0,0.1,14.8
+NT-11567,2026-11-10,Wall Clock,Home,South,R. Stone,2,28.0,0.05,15.1
+NT-11568,2026-11-10,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0,9.2
+NT-11569,2026-11-11,Steel Water Bottle,Kitchen,West,T. Hayes,15,18.0,0.15,9.2
+NT-11570,2026-11-11,Glass Food Container Set,Kitchen,North,A. Carter,4,32.0,0.15,18.4
+NT-11571,2026-11-11,Notebook Pack of 5,Office,North,A. Carter,24,14.0,0,6.1
+NT-11572,2026-11-11,Laptop Stand,Office,North,A. Carter,4,36.0,0,19.0
+NT-11573,2026-11-11,Cotton Throw Blanket,Home,West,T. Hayes,4,45.0,0.05,26.0
+NT-11574,2026-11-11,LED Desk Lamp,Home,East,J. Mills,24,39.0,0,21.5
+NT-11575,2026-11-11,Glass Food Container Set,Kitchen,West,T. Hayes,2,32.0,0.1,18.4
+NT-11576,2026-11-12,LED Desk Lamp,Home,South,R. Stone,6,39.0,0,21.5
+NT-11577,2026-11-12,Wall Clock,Home,North,J. Mills,4,28.0,0.05,15.1
+NT-11578,2026-11-12,Glass Food Container Set,Kitchen,West,T. Hayes,4,32.0,0,18.4
+NT-11579,2026-11-12,Laptop Stand,Office,North,A. Carter,2,36.0,0,19.0
+NT-11580,2026-11-12,Wall Clock,Home,East,L. Brooks,6,28.0,0,15.1
+NT-11581,2026-11-12,Steel Water Bottle,Kitchen,East,L. Brooks,10,18.0,0,9.2
+NT-11582,2026-11-12,Notebook Pack of 5,Office,East,J. Mills,10,14.0,0,6.1
+NT-11583,2026-11-13,Steel Water Bottle,Kitchen,North,A. Carter,15,18.0,0.1,9.2
+NT-11584,2026-11-13,Steel Water Bottle,Kitchen,West,T. Hayes,6,18.0,0.1,9.2
+NT-11585,2026-11-13,Travel Backpack,Travel,North,J. Mills,10,64.0,0,37.5
+NT-11586,2026-11-13,Travel Backpack,Travel,South,R. Stone,4,64.0,0.05,37.5
+NT-11587,2026-11-13,Bamboo Cutting Board,Kitchen,East,J. Mills,2,24.0,0.15,12.9
+NT-11588,2026-11-13,Desk Organizer,Office,North,A. Carter,4,22.0,0.1,11.4
+NT-11589,2026-11-14,Laptop Stand,Office,East,J. Mills,24,36.0,0.1,19.0
+NT-11590,2026-11-14,Laptop Stand,Office,East,L. Brooks,10,36.0,0,19.0
+NT-11591,2026-11-14,Canvas Tote Bag,Travel,South,R. Stone,6,16.0,0.15,7.3
+NT-11592,2026-11-14,Glass Food Container Set,Kitchen,South,R. Stone,4,32.0,0,18.4
+NT-11593,2026-11-14,Desk Organizer,Office,West,T. Hayes,4,22.0,0,11.4
+NT-11594,2026-11-14,Travel Backpack,Travel,South,R. Stone,15,64.0,0,37.5
+NT-11595,2026-11-14,Steel Water Bottle,Kitchen,West,T. Hayes,2,18.0,0.1,9.2
+NT-11596,2026-11-15,Notebook Pack of 5,Office,West,T. Hayes,10,14.0,0,6.1
+NT-11597,2026-11-15,Canvas Tote Bag,Travel,East,J. Mills,6,16.0,0,7.3
+NT-11598,2026-11-15,Bamboo Cutting Board,Kitchen,East,J. Mills,15,24.0,0.1,12.9
+NT-11599,2026-11-16,Canvas Tote Bag,Travel,East,L. Brooks,4,16.0,0,7.3
+NT-11600,2026-11-16,LED Desk Lamp,Home,South,R. Stone,4,39.0,0,21.5
+NT-11601,2026-11-16,Laptop Stand,Office,West,T. Hayes,6,36.0,0,19.0
+NT-11602,2026-11-16,Steel Water Bottle,Kitchen,South,R. Stone,10,18.0,0.15,9.2
+NT-11603,2026-11-16,Desk Organizer,Office,West,T. Hayes,15,22.0,0,11.4
+NT-11604,2026-11-16,Desk Organizer,Office,East,L. Brooks,4,22.0,0,11.4
+NT-11605,2026-11-16,LED Desk Lamp,Home,East,L. Brooks,4,39.0,0,21.5
+NT-11606,2026-11-17,Glass Food Container Set,Kitchen,East,J. Mills,10,32.0,0.1,18.4
+NT-11607,2026-11-17,Packing Cube Set,Travel,South,R. Stone,4,29.0,0,14.8
+NT-11608,2026-11-17,Laptop Stand,Office,West,T. Hayes,6,36.0,0.05,19.0
+NT-11609,2026-11-17,LED Desk Lamp,Home,North,A. Carter,2,39.0,0,21.5
+NT-11610,2026-11-17,LED Desk Lamp,Home,East,L. Brooks,6,39.0,0,21.5
+NT-11611,2026-11-17,LED Desk Lamp,Home,West,T. Hayes,10,39.0,0.05,21.5
+NT-11612,2026-11-17,Bamboo Cutting Board,Kitchen,South,R. Stone,4,24.0,0,12.9
+NT-11613,2026-11-17,LED Desk Lamp,Home,West,T. Hayes,6,39.0,0.05,21.5
+NT-11614,2026-11-18,Notebook Pack of 5,Office,South,R. Stone,24,14.0,0,6.1
+NT-11615,2026-11-18,Canvas Tote Bag,Travel,West,T. Hayes,15,16.0,0.15,7.3
+NT-11616,2026-11-18,Glass Food Container Set,Kitchen,South,R. Stone,10,32.0,0.15,18.4
+NT-11617,2026-11-18,Packing Cube Set,Travel,South,R. Stone,4,29.0,0,14.8
+NT-11618,2026-11-18,Glass Food Container Set,Kitchen,West,T. Hayes,6,32.0,0.05,18.4
+NT-11619,2026-11-19,LED Desk Lamp,Home,North,A. Carter,2,39.0,0,21.5
+NT-11620,2026-11-19,Glass Food Container Set,Kitchen,North,A. Carter,2,32.0,0,18.4
+NT-11621,2026-11-19,Desk Organizer,Office,North,J. Mills,6,22.0,0,11.4
+NT-11622,2026-11-19,Steel Water Bottle,Kitchen,West,T. Hayes,2,18.0,0,9.2
+NT-11623,2026-11-19,LED Desk Lamp,Home,West,T. Hayes,24,39.0,0,21.5
+NT-11624,2026-11-19,Notebook Pack of 5,Office,South,R. Stone,15,14.0,0,6.1
+NT-11625,2026-11-19,Cotton Throw Blanket,Home,South,R. Stone,2,45.0,0.05,26.0
+NT-11626,2026-11-20,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-11627,2026-11-20,Cotton Throw Blanket,Home,South,R. Stone,10,45.0,0,26.0
+NT-11628,2026-11-20,Packing Cube Set,Travel,North,J. Mills,6,29.0,0.05,14.8
+NT-11629,2026-11-20,Steel Water Bottle,Kitchen,North,A. Carter,6,18.0,0,9.2
+NT-11630,2026-11-20,Steel Water Bottle,Kitchen,North,A. Carter,15,18.0,0,9.2
+NT-11631,2026-11-20,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0,6.1
+NT-11632,2026-11-21,Wall Clock,Home,West,T. Hayes,6,28.0,0.1,15.1
+NT-11633,2026-11-21,Glass Food Container Set,Kitchen,North,A. Carter,2,32.0,0,18.4
+NT-11634,2026-11-21,Laptop Stand,Office,East,L. Brooks,10,36.0,0.05,19.0
+NT-11635,2026-11-21,Cotton Throw Blanket,Home,North,J. Mills,24,45.0,0,26.0
+NT-11636,2026-11-21,Packing Cube Set,Travel,North,A. Carter,4,29.0,0,14.8
+NT-11637,2026-11-22,Packing Cube Set,Travel,North,A. Carter,2,29.0,0,14.8
+NT-11638,2026-11-22,Steel Water Bottle,Kitchen,West,T. Hayes,4,18.0,0,9.2
+NT-11639,2026-11-22,Bamboo Cutting Board,Kitchen,South,R. Stone,15,24.0,0.1,12.9
+NT-11640,2026-11-22,Wall Clock,Home,North,A. Carter,15,28.0,0,15.1
+NT-11641,2026-11-23,Notebook Pack of 5,Office,East,J. Mills,6,14.0,0.1,6.1
+NT-11642,2026-11-23,Wall Clock,Home,West,T. Hayes,10,28.0,0,15.1
+NT-11643,2026-11-23,Travel Backpack,Travel,North,J. Mills,6,64.0,0,37.5
+NT-11644,2026-11-23,Glass Food Container Set,Kitchen,South,R. Stone,4,32.0,0,18.4
+NT-11645,2026-11-23,Cotton Throw Blanket,Home,North,J. Mills,15,45.0,0.05,26.0
+NT-11646,2026-11-23,Laptop Stand,Office,South,R. Stone,6,36.0,0,19.0
+NT-11647,2026-11-23,Travel Backpack,Travel,East,L. Brooks,10,64.0,0.05,37.5
+NT-11648,2026-11-24,Canvas Tote Bag,Travel,East,J. Mills,4,16.0,0.05,7.3
+NT-11649,2026-11-24,LED Desk Lamp,Home,South,R. Stone,15,39.0,0,21.5
+NT-11650,2026-11-24,Canvas Tote Bag,Travel,North,J. Mills,4,16.0,0,7.3
+NT-11651,2026-11-24,Laptop Stand,Office,North,J. Mills,10,36.0,0,19.0
+NT-11652,2026-11-24,Laptop Stand,Office,South,R. Stone,4,36.0,0,19.0
+NT-11653,2026-11-24,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0,9.2
+NT-11654,2026-11-24,Steel Water Bottle,Kitchen,North,J. Mills,2,18.0,0,9.2
+NT-11655,2026-11-25,Canvas Tote Bag,Travel,North,A. Carter,4,16.0,0,7.3
+NT-11656,2026-11-25,Travel Backpack,Travel,East,L. Brooks,4,64.0,0,37.5
+NT-11657,2026-11-25,Steel Water Bottle,Kitchen,North,J. Mills,4,18.0,0,9.2
+NT-11658,2026-11-25,Cotton Throw Blanket,Home,South,R. Stone,2,45.0,0.05,26.0
+NT-11659,2026-11-25,Desk Organizer,Office,South,R. Stone,15,22.0,0,11.4
+NT-11660,2026-11-25,Travel Backpack,Travel,East,L. Brooks,10,64.0,0,37.5
+NT-11661,2026-11-26,Desk Organizer,Office,North,J. Mills,10,22.0,0,11.4
+NT-11662,2026-11-26,Canvas Tote Bag,Travel,North,A. Carter,2,16.0,0,7.3
+NT-11663,2026-11-26,Canvas Tote Bag,Travel,East,J. Mills,15,16.0,0,7.3
+NT-11664,2026-11-26,Steel Water Bottle,Kitchen,East,J. Mills,6,18.0,0,9.2
+NT-11665,2026-11-26,Desk Organizer,Office,North,J. Mills,6,22.0,0.05,11.4
+NT-11666,2026-11-26,Notebook Pack of 5,Office,East,L. Brooks,24,14.0,0,6.1
+NT-11667,2026-11-27,Canvas Tote Bag,Travel,South,R. Stone,4,16.0,0.1,7.3
+NT-11668,2026-11-27,Canvas Tote Bag,Travel,South,R. Stone,6,16.0,0,7.3
+NT-11669,2026-11-27,Travel Backpack,Travel,North,A. Carter,6,64.0,0.05,37.5
+NT-11670,2026-11-27,Desk Organizer,Office,North,A. Carter,10,22.0,0.1,11.4
+NT-11671,2026-11-27,Cotton Throw Blanket,Home,North,J. Mills,4,45.0,0,26.0
+NT-11672,2026-11-27,Notebook Pack of 5,Office,South,R. Stone,10,14.0,0.05,6.1
+NT-11673,2026-11-28,Notebook Pack of 5,Office,West,T. Hayes,2,14.0,0.1,6.1
+NT-11674,2026-11-28,Bamboo Cutting Board,Kitchen,East,L. Brooks,10,24.0,0,12.9
+NT-11675,2026-11-28,Bamboo Cutting Board,Kitchen,South,R. Stone,2,24.0,0,12.9
+NT-11676,2026-11-28,Laptop Stand,Office,East,J. Mills,10,36.0,0,19.0
+NT-11677,2026-11-28,Wall Clock,Home,West,T. Hayes,6,28.0,0,15.1
+NT-11678,2026-11-28,Canvas Tote Bag,Travel,North,A. Carter,15,16.0,0,7.3
+NT-11679,2026-11-28,Canvas Tote Bag,Travel,West,T. Hayes,2,16.0,0,7.3
+NT-11680,2026-11-29,Wall Clock,Home,West,T. Hayes,24,28.0,0,15.1
+NT-11681,2026-11-29,Notebook Pack of 5,Office,North,J. Mills,10,14.0,0.05,6.1
+NT-11682,2026-11-29,Packing Cube Set,Travel,East,L. Brooks,10,29.0,0,14.8
+NT-11683,2026-11-29,Wall Clock,Home,West,T. Hayes,10,28.0,0,15.1
+NT-11684,2026-11-29,Steel Water Bottle,Kitchen,North,J. Mills,2,18.0,0.15,9.2
+NT-11685,2026-11-30,Bamboo Cutting Board,Kitchen,North,A. Carter,4,24.0,0.1,12.9
+NT-11686,2026-11-30,Steel Water Bottle,Kitchen,North,A. Carter,10,18.0,0,9.2
+NT-11687,2026-11-30,Notebook Pack of 5,Office,East,L. Brooks,10,14.0,0.05,6.1
+NT-11688,2026-11-30,Desk Organizer,Office,North,J. Mills,2,22.0,0.1,11.4
+NT-11689,2026-11-30,LED Desk Lamp,Home,South,R. Stone,4,39.0,0,21.5
+NT-11690,2026-11-30,Glass Food Container Set,Kitchen,North,A. Carter,6,32.0,0.05,18.4
+NT-11691,2026-11-30,Bamboo Cutting Board,Kitchen,West,T. Hayes,4,24.0,0.1,12.9
