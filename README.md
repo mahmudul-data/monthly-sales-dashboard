@@ -51,4 +51,4 @@ Open the new workbook once in Excel and save it, so the formulas are calculated.
 `sheet_kit.py` holds the shared layout, `generate_data.py` makes the fictional data, `build_workbook.py` writes the workbook, `verify.py` checks it.
 
 ---
-Made by Mahmudul Alam, Data, Excel & Automation Specialist. More samples: [portfolio](https://github.com/Chand-01/portfolio)
+Made by Mahmudul Alam, Data, Excel & Automation Specialist | Web Developer. More samples: [portfolio](https://github.com/Chand-01/portfolio)
