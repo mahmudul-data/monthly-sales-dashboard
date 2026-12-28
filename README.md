@@ -6,7 +6,7 @@
 
 A sales report for a small trading company. Choose a month in one cell and every number, chart and table follows it.
 
-**[Open the live Google Sheet (view only)](https://docs.google.com/spreadsheets/d/16iQvU4reF0kKb7cfBnGF0-07-U4IGPOfDWo_j78sB40/edit?usp=sharing)** or download [Monthly_Sales_Dashboard.xlsx](Monthly_Sales_Dashboard.xlsx).
+Download [Monthly_Sales_Dashboard.xlsx](Monthly_Sales_Dashboard.xlsx). To use it in Google Sheets, upload it to Drive and choose File > Save as Google Sheets.
 
 ## What it answers
 - How much did we sell this month, and is it above target?
